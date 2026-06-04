@@ -24,17 +24,64 @@
       padding: 0;
     }
 
-    :root {
-      --accent: #FF1493;
-      --text: #111111;
-      --soft: #555555;
-      --muted: #999999;
-      --bg: #FFFFFF;
-      --bg-soft: #F7F7F7;
-      --border: #E5E5E5;
-      --ease: cubic-bezier(.22, 1, .36, 1);
-    }
+/* ── NOUVELLE PALETTE "ARTISAN" ────────────────────── */
+:root {
+  --accent: #D94625; /* Un terracotta plus brut et artisanal */
+  --text: #2D2A26;
+  --soft: #635F58;
+  --muted: #A8A199;
+  --bg: #FAFAF8; /* Un blanc cassé papier */
+  --bg-soft: #F1EFEA;
+  --border: #E0DCD5;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
 
+/* ── TYPO PLUS "BRUTE" ────────────────────────────── */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  /* Augmentation légère de la taille pour la lisibilité "atelier" */
+  font-size: 16px; 
+}
+
+h1, h2, h3 {
+  font-family: 'DM Serif Display', serif; /* Plus élégant/classique */
+  text-transform: none; /* Moins agressif que le Righteous */
+  letter-spacing: -0.02em;
+}
+
+/* ── LOOK "CARNET DE TRAVAIL" ────────────────────── */
+.fc, .proj-card, .contact-form {
+  border: 1px solid var(--border);
+  box-shadow: 4px 4px 0px rgba(0,0,0,0.03); /* Effet "papier épais" */
+  border-radius: 2px; /* Coins moins arrondis pour un look plus pro/brut */
+}
+
+.fc:hover, .proj-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px rgba(0,0,0,0.05);
+}
+
+/* ── AJUSTEMENT DES BOUTONS ──────────────────────── */
+.btn-primary {
+  border-radius: 0; /* Look plus fonctionnel/outil */
+  padding: 1rem 2rem;
+  border: 2px solid var(--text);
+  background: var(--text);
+}
+
+.btn-ghost {
+  border-radius: 0;
+  border: 2px solid var(--border);
+}
+
+/* ── DÉTAILS D'ATELIER ───────────────────────────── */
+.s-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: var(--accent);
+}
     html {
       scroll-behavior: smooth;
     }
