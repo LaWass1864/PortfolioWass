@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitting — Étude de cas · Wassila Amoura</title>
+  <meta name="description"
+    content="Étude de cas Hitting : app iOS et Android pour les coachs de boxe, conçue et développée par Wassila Amoura, de la discovery à la publication sur les stores.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Righteous&display=swap"
+    rel="stylesheet">
+  <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=3oZSqVzWy9HH&format=png&color=000000"
+    type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div id="prog"></div>
+
+  <nav id="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html">Wassila<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="index.html#demarche">Démarche</a></li>
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="contenu">
+    <div class="container">
+
+      <header class="cs-hero">
+        <a class="cs-back" href="index.html#projects">← Tous les projets</a>
+        <div class="s-label">Étude de cas · App iOS &amp; Android</div>
+        <h1 class="cs-title">Hitting</h1>
+        <p class="cs-lead">
+          Une app qui aide les coachs de boxe à organiser des interclubs et à trouver des adversaires compatibles
+          pour leurs boxeurs. Je l'ai conçue et développée, des premiers entretiens avec les coachs jusqu'à la
+          publication sur les stores.
+        </p>
+
+        <dl class="cs-meta">
+          <div>
+            <dt>Rôle</dt>
+            <dd>Product Designer &amp; développeuse</dd>
+          </div>
+          <div>
+            <dt>Client</dt>
+            <dd>Un coach de boxe (mission freelance)</dd>
+          </div>
+          <div>
+            <dt>Période</dt>
+            <dd>Avril 2024 – aujourd'hui</dd>
+          </div>
+          <div>
+            <dt>Plateformes</dt>
+            <dd>iOS et Android</dd>
+          </div>
+        </dl>
+      </header>
+
+      <figure class="cs-figure reveal">
+        <img src="HittingCover.webp"
+          alt="Deux écrans de Hitting : le tableau de bord du coach avec ses statistiques, son prochain événement et son calendrier, et la liste des galas de boxe à venir">
+        <figcaption>Le tableau de bord du coach et la liste des galas à venir.</figcaption>
+      </figure>
+
+      <section class="cs-section reveal" aria-labelledby="probleme">
+        <h2 id="probleme">Le besoin</h2>
+        <p>
+          Organiser un interclub suppose de trouver, pour chaque boxeur, un adversaire compatible dans un autre
+          club. Hitting centralise ce travail : <strong>les coachs inscrivent leurs boxeurs, un algorithme de
+            matching propose des adversaires compatibles</strong>, et les résultats des combats alimentent les
+          statistiques du club.
+        </p>
+      </section>
+
+      <section class="cs-section reveal" aria-labelledby="demarche-cs">
+        <h2 id="demarche-cs">Ma démarche</h2>
+        <ol class="cs-phases">
+          <li class="cs-phase">
+            <span class="cs-phase-label">01 · Discovery</span>
+            <div>
+              <h3>Comprendre le terrain</h3>
+              <ul>
+                <li>Recueil du besoin avec le client.</li>
+                <li>Entretiens utilisateurs avec des coachs.</li>
+                <li>Cartographie des parcours (user journey) et priorisation des fonctionnalités.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="cs-phase">
+            <span class="cs-phase-label">02 · Conception</span>
+            <div>
+              <h3>Concevoir et prototyper</h3>
+              <ul>
+                <li>Wireframes basse puis haute fidélité.</li>
+                <li>Prototypes interactifs sur Figma.</li>
+                <li>Design system de plus de 40 composants.</li>
+                <li>Itérations à partir des retours du terrain.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="cs-phase">
+            <span class="cs-phase-label">03 · Développement</span>
+            <div>
+              <h3>Développer ce que j'ai conçu</h3>
+              <ul>
+                <li>Application en React Native / Expo.</li>
+                <li>Backend et automatisations avec Firebase et Airtable.</li>
+                <li>Base de 1 175 clubs de boxe géolocalisés, en France et en outre-mer.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="cs-phase">
+            <span class="cs-phase-label">04 · Lancement</span>
+            <div>
+              <h3>Publier et améliorer</h3>
+              <p>Publication sur le Google Play Store puis sur l'App Store en novembre 2026. Depuis, de nouvelles
+                fonctionnalités ont été livrées :</p>
+              <ul>
+                <li>Recherche de son club parmi les 1 175 clubs à l'inscription.</li>
+                <li>Distinction KO / TKO dans la saisie des résultats.</li>
+                <li>Palmarès qui cumule les combats saisis à la main et ceux enregistrés dans l'app.</li>
+                <li>Champs obligatoires à la création d'un boxeur, pour fiabiliser le matching.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cs-section reveal" aria-labelledby="resultats">
+        <h2 id="resultats">Résultats</h2>
+        <ul class="cs-results">
+          <li class="cs-result">
+            <span class="cs-result-num">24</span>
+            <span class="cs-result-lbl">coachs inscrits</span>
+          </li>
+          <li class="cs-result">
+            <span class="cs-result-num">135</span>
+            <span class="cs-result-lbl">inscriptions de boxeurs traitées</span>
+          </li>
+          <li class="cs-result">
+            <span class="cs-result-num">70</span>
+            <span class="cs-result-lbl">matchs compatibles identifiés</span>
+          </li>
+        </ul>
+        <p>Chiffres de décembre 2026.</p>
+        <div class="cs-tags">
+          <span class="proj-chip">Product Discovery</span>
+          <span class="proj-chip">User journey</span>
+          <span class="proj-chip">Figma</span>
+          <span class="proj-chip">Design system</span>
+          <span class="proj-chip">React Native / Expo</span>
+          <span class="proj-chip">Firebase</span>
+          <span class="proj-chip">Airtable</span>
+        </div>
+      </section>
+
+      <div class="cs-next">
+        <a class="btn-ghost" href="index.html#projects">← Tous les projets</a>
+        <a class="btn-primary" href="amoki.html">Étude de cas suivante : Amoki Éditions →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="foot-logo" href="index.html">Wassila<span>.</span></a>
+      <span class="foot-copy">
+        Product Designer UX/UI · Développeuse front-end · Formatrice · 2026
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
