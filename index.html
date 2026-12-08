@@ -4,1616 +4,501 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wassila Amoura — Formatrice & Développeuse</title>
+  <title>Wassila Amoura — Product Designer UX/UI</title>
+  <meta name="description"
+    content="Portfolio de Wassila Amoura, Product Designer UX/UI : design system, accessibilité RGAA et double profil design et front-end. Études de cas Hitting et Amoki Éditions.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Righteous&display=swap"
     rel="stylesheet">
-    <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=3oZSqVzWy9HH&format=png&color=000000" type="image/x-icon">
-
-    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
-  <style>
-
-    
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-/* ── NOUVELLE PALETTE "ARTISAN" ────────────────────── */
-:root {
-  --accent: #D94625; /* Un terracotta plus brut et artisanal */
-  --text: #2D2A26;
-  --soft: #635F58;
-  --muted: #A8A199;
-  --bg: #FAFAF8; /* Un blanc cassé papier */
-  --bg-soft: #F1EFEA;
-  --border: #E0DCD5;
-  --ease: cubic-bezier(.22, 1, .36, 1);
-}
-
-/* ── TYPO PLUS "BRUTE" ────────────────────────────── */
-body {
-  font-family: 'Inter', system-ui, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  /* Augmentation légère de la taille pour la lisibilité "atelier" */
-  font-size: 16px; 
-}
-
-h1, h2, h3 {
-  font-family: 'DM Serif Display', serif; /* Plus élégant/classique */
-  text-transform: none; /* Moins agressif que le Righteous */
-  letter-spacing: -0.02em;
-}
-
-/* ── LOOK "CARNET DE TRAVAIL" ────────────────────── */
-.fc, .proj-card, .contact-form {
-  border: 1px solid var(--border);
-  box-shadow: 4px 4px 0px rgba(0,0,0,0.03); /* Effet "papier épais" */
-  border-radius: 2px; /* Coins moins arrondis pour un look plus pro/brut */
-}
-
-.fc:hover, .proj-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 6px 6px 0px rgba(0,0,0,0.05);
-}
-
-/* ── AJUSTEMENT DES BOUTONS ──────────────────────── */
-.btn-primary {
-  border-radius: 0; /* Look plus fonctionnel/outil */
-  padding: 1rem 2rem;
-  border: 2px solid var(--text);
-  background: var(--text);
-}
-
-.btn-ghost {
-  border-radius: 0;
-  border: 2px solid var(--border);
-}
-
-/* ── DÉTAILS D'ATELIER ───────────────────────────── */
-.s-label {
-  font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  color: var(--accent);
-}
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    /* ── SCROLL PROGRESS ──────────────────────────────── */
-    #prog {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 2px;
-      width: 0%;
-      background: var(--accent);
-      z-index: 1000;
-      transition: width .12s linear;
-    }
-
-    /* ── NAV ──────────────────────────────────────────── */
-    nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 99;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1.4rem 3rem;
-      background: rgba(255, 255, 255, .92);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid transparent;
-      transition: border-color .3s;
-    }
-
-    nav.scrolled {
-      border-color: var(--border);
-    }
-
-    .nav-logo {
-      font-family: 'DM Serif Display', serif;
-      font-size: 1.1rem;
-      color: var(--text);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-
-    .nav-logo span {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 2.5rem;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: .85rem;
-      font-weight: 500;
-      color: var(--soft);
-      text-decoration: none;
-      position: relative;
-      transition: color .2s;
-    }
-
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: var(--accent);
-      transition: width .25s var(--ease);
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    .nav-links a:hover::after {
-      width: 100%;
-    }
-
-    /* ── CONTAINER ────────────────────────────────────── */
-    .container {
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 0 2.5rem;
-    }
-
-    /* ── SECTION LABEL ────────────────────────────────── */
-    .s-label {
-      font-size: .7rem;
-      font-weight: 600;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 2.5rem;
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-    }
-
-    .s-label::before {
-      content: '';
-      width: 20px;
-      height: 1.5px;
-      background: var(--accent);
-      flex-shrink: 0;
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── HERO ─────────────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-
-    .hero-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: center;
-}
-
-.hero-left {
-  max-width: 600px;
-}
-
-.hero-right {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.hero-photo-bg {
-  position: relative;
-  width: 320px;
-  height: 380px;
-  background: linear-gradient(135deg, #FF1493 0%, #00D9FF 50%, #C066FF 100%);
-  border-radius: 60px 60px 80px 60px; /* Formes arrondies asymétriques */
-  padding: 8px;
-  box-shadow: 0 20px 60px rgba(255, 20, 147, 0.25);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.hero-photo-bg img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 55px 55px 75px 55px;
-  display: block;
-}
-
-/* Mobile */
-@media (max-width: 880px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
-  .hero-photo-bg {
-    width: 280px;
-    height: 340px;
-  }
-}
-
-@media (max-width: 600px) {
-  .hero-grid {
-    gap: 2rem;
-  }
-
-  .hero-photo-bg {
-    width: 240px;
-    height: 300px;
-  }
-}
-    #hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding-top: 6rem;
-      padding-bottom: 4rem;
-    }
-
-    .hero-inner {
-      max-width: 820px;
-    }
-
-    .hero-eyebrow {
-      font-size: .82rem;
-      font-weight: 500;
-      color: var(--muted);
-      letter-spacing: .08em;
-      margin-bottom: 1.75rem;
-      opacity: 0;
-      animation: fadeUp .6s var(--ease) .1s forwards;
-    }
-
-    .hero-name {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(3.5rem, 8vw, 7rem);
-      line-height: .96;
-      letter-spacing: -.02em;
-      color: var(--text);
-      margin-bottom: 2rem;
-    }
-
-    .hero-name .ln {
-      overflow: hidden;
-      display: block;
-    }
-
-    .hero-name .ln span {
-      display: block;
-      transform: translateY(105%);
-      animation: slideUp .85s var(--ease) forwards;
-    }
-
-    .hero-name .ln:nth-child(1) span {
-      animation-delay: .15s;
-    }
-
-    .hero-name .ln:nth-child(2) span {
-      animation-delay: .28s;
-    }
-
-    .hero-bio {
-      font-size: clamp(1rem, 1.8vw, 1.18rem);
-      line-height: 1.75;
-      color: var(--soft);
-      max-width: 600px;
-      margin-bottom: 2.5rem;
-      opacity: 0;
-      animation: fadeUp .7s var(--ease) .5s forwards;
-    }
-
-    .hero-bio em {
-      font-family: 'DM Serif Display', serif;
-      font-style: italic;
-      color: var(--text);
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 4rem;
-      opacity: 0;
-      animation: fadeUp .7s var(--ease) .65s forwards;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      padding: .8rem 1.75rem;
-      background: var(--text);
-      color: white;
-      font-size: .88rem;
-      font-weight: 600;
-      border-radius: 4px;
-      text-decoration: none;
-      transition: background .2s, transform .2s var(--ease);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .btn-ghost {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      padding: .8rem 1.75rem;
-      background: transparent;
-      color: var(--soft);
-      font-size: .88rem;
-      font-weight: 500;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      text-decoration: none;
-      transition: border-color .2s, color .2s;
-    }
-
-    .btn-ghost:hover {
-      border-color: var(--text);
-      color: var(--text);
-    }
-
-    .hero-stats {
-      display: flex;
-      gap: 3rem;
-      flex-wrap: wrap;
-      padding-top: 3rem;
-      border-top: 1px solid var(--border);
-      opacity: 0;
-      animation: fadeUp .7s var(--ease) .8s forwards;
-    }
-
-    h1, h2, h3 {
-  font-family: 'Righteous', sans-serif; /* ou 'Broadcast' si dispo */
-  font-weight: 900;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.nav-logo {
-  font-family: 'Righteous', sans-serif;
-  font-size: 1.5rem;
-  font-weight: 900;
-  letter-spacing: 3px;
-}
-
-    .hs-num {
-      font-family: 'DM Serif Display', serif;
-      font-size: 2rem;
-      color: var(--text);
-      line-height: 1;
-      margin-bottom: .2rem;
-    }
-
-    .hs-num span {
-      color: var(--accent);
-    }
-
-    .hs-lbl {
-      font-size: .8rem;
-      color: var(--muted);
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── FORMATIONS ───────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-    #formations {
-      padding: 8rem 0;
-      background: var(--bg-soft);
-    }
-
-    .form-intro {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-      align-items: end;
-      margin-bottom: 3.5rem;
-    }
-
-    .form-intro h2 {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(2rem, 3.5vw, 2.8rem);
-      line-height: 1.1;
-      letter-spacing: -.015em;
-    }
-
-    .form-intro h2 em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .form-intro-right {
-      font-size: .95rem;
-      color: var(--soft);
-      line-height: 1.7;
-      max-width: 400px;
-    }
-
-    .form-cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5px;
-      background: var(--border);
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .fc {
-      background: var(--bg);
-      padding: 2.25rem;
-      display: flex;
-      flex-direction: column;
-      transition: background .2s;
-    }
-
-    .fc:hover {
-      background: #FEFEFE;
-    }
-
-    .fc-accent {
-      width: 32px;
-      height: 3px;
-      border-radius: 2px;
-      margin-bottom: 1.5rem;
-    }
-
-    .fc-accent.pink {
-      background: var(--accent);
-    }
-
-    .fc-accent.dark {
-      background: var(--text);
-    }
-
-    .fc-accent.mid {
-      background: #BBB;
-    }
-
-    .fc-icon {
-      font-size: 1.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .fc-title {
-      font-family: 'DM Serif Display', serif;
-      font-size: 1.2rem;
-      margin-bottom: .75rem;
-      letter-spacing: -.01em;
-    }
-
-    .fc-desc {
-      font-size: .875rem;
-      color: var(--soft);
-      line-height: 1.65;
-      flex: 1;
-      margin-bottom: 1.5rem;
-    }
-
-    .fc-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .4rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .fc-tag {
-      font-size: .72rem;
-      font-weight: 500;
-      padding: .28rem .7rem;
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: 100px;
-      color: var(--soft);
-    }
-
-    .fc-stat {
-      font-size: .78rem;
-      font-weight: 600;
-      color: var(--muted);
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      margin-top: auto;
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── PROJECTS ─────────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-    #projects {
-      padding: 8rem 0;
-    }
-
-    .proj-intro {
-      margin-bottom: 3.5rem;
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 2rem;
-    }
-
-    .proj-intro h2 {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(2rem, 3.5vw, 2.8rem);
-      letter-spacing: -.015em;
-      line-height: 1.1;
-    }
-
-    .proj-intro-sub {
-      font-size: .9rem;
-      color: var(--soft);
-      max-width: 360px;
-      line-height: 1.6;
-    }
-
-    .proj-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .proj-card {
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      display: flex;
-      flex-direction: column;
-      transition: transform .3s var(--ease), box-shadow .3s;
-    }
-
-    .proj-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, .07);
-    }
-
-    .proj-img {
-      width: 100%;
-      height: 220px;
-      overflow: hidden;
-      background: var(--bg-soft);
-      position: relative;
-      flex-shrink: 0;
-    }
-
-    .proj-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform .5s var(--ease);
-    }
-
-    .proj-card:hover .proj-img img {
-      transform: scale(1.04);
-    }
-
-    .proj-img-fb {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 3rem;
-    }
-
-    .proj-body {
-      padding: 1.5rem;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .proj-cat {
-      font-size: .7rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: .5rem;
-    }
-
-    .proj-title {
-      font-family: 'DM Serif Display', serif;
-      font-size: 1.25rem;
-      letter-spacing: -.01em;
-      margin-bottom: .5rem;
-    }
-
-    .proj-desc {
-      font-size: .85rem;
-      color: var(--soft);
-      line-height: 1.6;
-      flex: 1;
-      margin-bottom: 1.25rem;
-    }
-
-    .proj-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .35rem;
-      margin-top: auto;
-    }
-
-    .proj-chip {
-      font-size: .7rem;
-      font-weight: 500;
-      padding: .25rem .65rem;
-      border: 1px solid var(--border);
-      border-radius: 100px;
-      color: var(--muted);
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── ABOUT ────────────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-    #about {
-      padding: 8rem 0;
-      background: var(--bg-soft);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 5rem;
-      align-items: start;
-    }
-
-    .about-text h2 {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(1.8rem, 3vw, 2.4rem);
-      letter-spacing: -.015em;
-      line-height: 1.15;
-      margin-bottom: 1.5rem;
-    }
-
-    .about-text h2 em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .about-p {
-      font-size: .93rem;
-      color: var(--soft);
-      line-height: 1.75;
-      margin-bottom: 1rem;
-    }
-
-    .about-p strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    /* Timeline */
-    .about-timeline {
-      margin-top: 2.5rem;
-      position: relative;
-    }
-
-    .tl-line {
-      position: absolute;
-      left: 0;
-      top: 10px;
-      bottom: 10px;
-      width: 1px;
-      background: var(--border);
-    }
-
-    .tl-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 1.25rem;
-      padding: 0 0 2rem 1.5rem;
-      position: relative;
-    }
-
-    .tl-row::before {
-      content: '';
-      position: absolute;
-      left: -4px;
-      top: 10px;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--border);
-      border: 2px solid var(--bg-soft);
-    }
-
-    .tl-row.active::before {
-      background: var(--accent);
-    }
-
-    .tl-year {
-      font-size: .75rem;
-      font-weight: 600;
-      color: var(--muted);
-      white-space: nowrap;
-      min-width: 3.5rem;
-      padding-top: 1px;
-    }
-
-    .proj-link {
-  margin-top: auto;
-  color: var(--accent-color); /* ta couleur accent */
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.9rem;
-  transition: all 0.3s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.proj-link:hover {
-  gap: 1rem;
-  color: var(--accent-dark); /* couleur hover */
-}
-
-    .tl-title {
-      font-weight: 600;
-      font-size: .9rem;
-      margin-bottom: .2rem;
-    }
-
-    .tl-desc {
-      font-size: .82rem;
-      color: var(--soft);
-      line-height: 1.5;
-    }
-
-    /* Skills */
-    .about-right {}
-
-    .skills-group {
-      margin-bottom: 2rem;
-    }
-
-    .sg-label {
-      font-size: .7rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: .75rem;
-    }
-
-    .sg-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .4rem;
-    }
-
-    .sg-badge {
-      font-size: .8rem;
-      font-weight: 500;
-      padding: .35rem .85rem;
-      border-radius: 100px;
-      border: 1px solid var(--border);
-      color: var(--soft);
-      background: var(--bg);
-      transition: border-color .2s, color .2s;
-    }
-
-    .sg-badge:hover {
-      border-color: var(--text);
-      color: var(--text);
-    }
-
-    .sg-badge.featured {
-      border-color: rgba(255, 20, 147, .3);
-      color: var(--accent);
-      background: rgba(255, 20, 147, .04);
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── CONTACT ──────────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-    #contact {
-      padding: 8rem 0;
-    }
-
-    .contact-wrap {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 5rem;
-      align-items: start;
-    }
-
-    .contact-left h2 {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(1.8rem, 3vw, 2.6rem);
-      letter-spacing: -.015em;
-      line-height: 1.15;
-      margin-bottom: 1.25rem;
-    }
-
-    .contact-left h2 em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .contact-sub {
-      font-size: .93rem;
-      color: var(--soft);
-      line-height: 1.7;
-      margin-bottom: 2.5rem;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .cl-item {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      padding: 1rem 1.25rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      text-decoration: none;
-      color: var(--text);
-      transition: border-color .2s, transform .2s var(--ease);
-    }
-
-    .cl-item:hover {
-      border-color: var(--text);
-      transform: translateX(4px);
-    }
-
-    .cl-icon {
-      width: 36px;
-      height: 36px;
-      background: var(--bg-soft);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-      flex-shrink: 0;
-    }
-
-    .cl-lbl {
-      font-size: .72rem;
-      color: var(--muted);
-      margin-bottom: .1rem;
-    }
-
-    .cl-val {
-      font-size: .88rem;
-      font-weight: 500;
-    }
-
-    /* Contact form */
-    .contact-form {
-      background: var(--bg-soft);
-      border-radius: 12px;
-      padding: 2.5rem;
-      border: 1px solid var(--border);
-    }
-
-    .contact-form h3 {
-      font-family: 'DM Serif Display', serif;
-      font-size: 1.3rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .fg {
-      margin-bottom: 1.25rem;
-    }
-
-    .fg label {
-      display: block;
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .04em;
-      color: var(--soft);
-      margin-bottom: .45rem;
-    }
-
-    .fg input,
-    .fg textarea,
-    .fg select {
-      width: 100%;
-      padding: .75rem 1rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: .88rem;
-      color: var(--text);
-      background: var(--bg);
-      transition: border-color .2s;
-      outline: none;
-    }
-
-    .fg input:focus,
-    .fg textarea:focus,
-    .fg select:focus {
-      border-color: var(--text);
-    }
-
-    .fg textarea {
-      resize: vertical;
-      min-height: 110px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-    }
-
-    .form-submit {
-      width: 100%;
-      padding: .85rem;
-      background: var(--text);
-      color: white;
-      border: none;
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: .88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background .2s;
-      margin-top: .5rem;
-    }
-
-    .form-submit:hover {
-      background: var(--accent);
-    }
-
-    /* ── FOOTER ───────────────────────────────────────── */
-    footer {
-      padding: 2rem 2.5rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .footer-inner {
-      max-width: 1060px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .foot-logo {
-      font-family: 'DM Serif Display', serif;
-      font-size: 1rem;
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .foot-logo span {
-      color: var(--accent);
-    }
-
-    .foot-copy {
-      font-size: .8rem;
-      color: var(--muted);
-    }
-
-    /* ══════════════════════════════════════════════════ */
-    /* ── ANIMATIONS ───────────────────────────────────── */
-    /* ══════════════════════════════════════════════════ */
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(16px);
-      }
-
-      to {
-        opacity: 1;
-        transform: none;
-      }
-    }
-
-    @keyframes slideUp {
-      from {
-        transform: translateY(105%);
-      }
-
-      to {
-        transform: none;
-      }
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity .65s var(--ease), transform .65s var(--ease);
-    }
-
-    .reveal.in {
-      opacity: 1;
-      transform: none;
-    }
-
-    .stagger>* {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity .55s var(--ease), transform .55s var(--ease);
-    }
-
-    .stagger.in>*:nth-child(1) {
-      opacity: 1;
-      transform: none;
-      transition-delay: 0s;
-    }
-
-    .stagger.in>*:nth-child(2) {
-      opacity: 1;
-      transform: none;
-      transition-delay: .1s;
-    }
-
-    .stagger.in>*:nth-child(3) {
-      opacity: 1;
-      transform: none;
-      transition-delay: .2s;
-    }
-
-    .stagger.in>*:nth-child(4) {
-      opacity: 1;
-      transform: none;
-      transition-delay: .3s;
-    }
-
-    /* ── RESPONSIVE ───────────────────────────────────── */
-    @media (max-width: 880px) {
-      nav {
-        padding: 1.1rem 1.5rem;
-      }
-
-      .nav-links {
-        gap: 1.5rem;
-      }
-
-      .form-intro {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-      }
-
-      .form-cards {
-        grid-template-columns: 1fr;
-        gap: 0;
-      }
-
-      .proj-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-      }
-
-      .contact-wrap {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .nav-links {
-        display: none;
-      }
-
-      .container {
-        padding: 0 1.25rem;
-      }
-
-      .hero-stats {
-        gap: 2rem;
-      }
-
-      .form-row {
-        grid-template-columns: 1fr;
-      }
-
-      .proj-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-      *,
-      *::before,
-      *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-      }
-
-      .hero-name .ln span {
-        transform: none;
-      }
-    }
-  </style>
+  <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=3oZSqVzWy9HH&format=png&color=000000"
+    type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
+  <a class="skip-link" href="#projects">Aller aux projets</a>
   <div id="prog"></div>
 
-  
-
   <!-- ══ NAV ══════════════════════════════════════════════════════════ -->
-  <nav id="nav">
+  <nav id="nav" aria-label="Navigation principale">
     <a class="nav-logo" href="#hero">Wassila<span>.</span></a>
     <ul class="nav-links">
-      <li><a href="#formations">Formations</a></li>
       <li><a href="#projects">Projets</a></li>
+      <li><a href="#demarche">Démarche</a></li>
+      <li><a href="#formations">Formations</a></li>
       <li><a href="#about">À propos</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- ══ HERO ══════════════════════════════════════════════════════════ -->
-  <section id="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <!-- GAUCHE: TEXTE -->
-      <div class="hero-left">
-        <h1 class="hero-name">
-          <span class="ln"><span>Wassila</span></span>
-          <span class="ln"><span>Amoura.</span></span>
-        </h1>
+  <main>
 
-        <p class="hero-bio">
-          Formatrice UX/UI et développeuse créative
-        </p>
+    <!-- ══ HERO ══════════════════════════════════════════════════════════ -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <p class="hero-eyebrow">Product Designer UX/UI · Design System &amp; Accessibilité RGAA</p>
+            <h1 class="hero-name">
+              <span class="ln"><span>Wassila</span></span>
+              <span class="ln"><span>Amoura.</span></span>
+            </h1>
 
-        <div class="hero-actions">
-          <a href="#formations" class="btn-primary">Voir les formations →</a>
-          <a href="#contact" class="btn-ghost">Me contacter</a>
-        </div>
+            <p class="hero-bio">
+              Je conçois des produits numériques <em>de la recherche utilisateur jusqu'à la mise en production</em>.
+              Mon double profil design et front-end facilite le travail avec les développeurs, et je forme des
+              designers au Figma avancé et à l'accessibilité.
+            </p>
 
-        <div class="hero-stats stagger">
-          <div class="hs-item">
-            <div class="hs-num">20<span>+</span></div>
-            <div class="hs-lbl">Formations livrées</div>
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary">Voir les projets →</a>
+              <a href="#contact" class="btn-ghost">Me contacter</a>
+            </div>
+
+            <div class="hero-stats stagger">
+              <div class="hs-item">
+                <div class="hs-num">3<span>+</span></div>
+                <div class="hs-lbl">Projets en production</div>
+              </div>
+              <div class="hs-item">
+                <div class="hs-num">20<span>+</span></div>
+                <div class="hs-lbl">Formations livrées</div>
+              </div>
+              <div class="hs-item">
+                <div class="hs-num">200<span>+</span></div>
+                <div class="hs-lbl">Apprenants formés</div>
+              </div>
+            </div>
           </div>
-          <div class="hs-item">
-            <div class="hs-num">200<span>+</span></div>
-            <div class="hs-lbl">Apprenants formés</div>
-          </div>
-          <div class="hs-item">
-            <div class="hs-num">3<span>+</span></div>
-            <div class="hs-lbl">Projets en production</div>
+
+          <div class="hero-right">
+            <div class="hero-photo-bg">
+              <img src="me.png" alt="Portrait illustré de Wassila Amoura">
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- DROITE: PHOTO -->
-      <div class="hero-right">
-        <div class="hero-photo-bg">
-          <img src="me.png" alt="Wassila portrait">
+    <!-- ══ PROJECTS ══════════════════════════════════════════════════════ -->
+    <section id="projects">
+      <div class="container">
+
+        <div class="s-label">Projets</div>
+
+        <div class="proj-intro reveal">
+          <h2>Le travail concret.</h2>
+          <p class="proj-intro-sub">De la recherche utilisateur à la mise en production : parcours, design system,
+            accessibilité et développement.</p>
+        </div>
+
+        <div class="proj-grid stagger">
+
+          <!-- Hitting -->
+          <article class="proj-card">
+            <div class="proj-img">
+              <img src="HittingCover.webp" alt="Écrans de l'application Hitting : tableau de bord du coach et liste des galas de boxe">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">App iOS &amp; Android · Product Design &amp; Dev</div>
+              <h3 class="proj-title">Hitting</h3>
+              <p class="proj-desc">App qui aide les coachs de boxe à organiser des interclubs et à trouver des
+                adversaires compatibles. De la discovery à la publication sur les stores : 24 coachs inscrits et
+                70 matchs compatibles identifiés.</p>
+              <div class="proj-chips">
+                <span class="proj-chip">Figma</span>
+                <span class="proj-chip">Design system</span>
+                <span class="proj-chip">React Native</span>
+                <span class="proj-chip">Firebase</span>
+              </div>
+              <div class="proj-actions">
+                <a href="hitting.html" class="proj-link">Lire l'étude de cas →</a>
+                <a href="https://hitting.fr/" target="_blank" rel="noopener" class="proj-link">Site de l'app ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Amoki -->
+          <article class="proj-card">
+            <div class="proj-img">
+              <img src="MockupAmoki.png" alt="Écrans de l'application iOS Amoki Éditions : histoires audio illustrées et paiement">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">App iOS · UX/UI Design</div>
+              <h3 class="proj-title">Amoki Éditions</h3>
+              <p class="proj-desc">App de livres audio aux parcours transactionnels complexes. 15 wireframes,
+                8 prototypes, un design system dédié et une interface conforme RGAA AA, qui a permis d'obtenir une
+                subvention publique.</p>
+              <div class="proj-chips">
+                <span class="proj-chip">Figma</span>
+                <span class="proj-chip">Recherche utilisateur</span>
+                <span class="proj-chip">RGAA AA</span>
+                <span class="proj-chip">Subvention ✓</span>
+              </div>
+              <div class="proj-actions">
+                <a href="amoki.html" class="proj-link">Lire l'étude de cas →</a>
+                <a href="https://www.figma.com/design/8WkIwOBXgCKiMiDE06mGAY/Amoki?node-id=347-1353&t=b7QQU9ddtpI4ohqg-1"
+                  target="_blank" rel="noopener" class="proj-link">Figma ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- GigiRH -->
+          <article class="proj-card">
+            <div class="proj-img">
+              <img src="GigiRhCover.png" alt="Couverture du projet Gigi RH">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">Web Design · Design System</div>
+              <h3 class="proj-title">GigiRH</h3>
+              <p class="proj-desc">Site web RH conçu sur Figma avec son design system, moderne et accessible.
+                Audit d'accessibilité WCAG complet, mis en ligne sur Wix.</p>
+              <div class="proj-chips">
+                <span class="proj-chip">Figma</span>
+                <span class="proj-chip">Audit WCAG</span>
+                <span class="proj-chip">Wix</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://www.figma.com/design/cIOMEtv4sQZdzsE5dJZWNA/Design-system-Gigi-rh?node-id=7-11&t=uvy2ww1N7fD4VghY-1"
+                  target="_blank" rel="noopener" class="proj-link">Voir le design ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Guilhem Angui -->
+          <article class="proj-card">
+            <div class="proj-img">
+              <div class="proj-cover-type" role="img" aria-label="Couverture du projet Guilhem Angui">
+                <strong>Guilhem Angui</strong>
+                <span>Site vitrine · Boxe</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">Web Design · UI</div>
+              <h3 class="proj-title">Guilhem Angui</h3>
+              <p class="proj-desc">Site vitrine pour le boxeur Guilhem Angui. Direction artistique et maquette
+                complète sur Figma, pensées pour porter son image et son parcours sportif.</p>
+              <div class="proj-chips">
+                <span class="proj-chip">Figma</span>
+                <span class="proj-chip">UI Design</span>
+                <span class="proj-chip">Identité sportive</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://www.figma.com/design/65IAlNs9d7R7hwothLiZQO/Site-de-guilhem?node-id=0-1&t=5fxpM1cwNVtCfFQg-1"
+                  target="_blank" rel="noopener" class="proj-link">Voir le design ↗</a>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
-    </div>
-  </div>
-</section>
-  <!-- ══ FORMATIONS ════════════════════════════════════════════════════ -->
-  <section id="formations">
-    <div class="container">
+    </section>
 
-      <div class="s-label">Formations</div>
+    <!-- ══ DÉMARCHE ══════════════════════════════════════════════════════ -->
+    <section id="demarche">
+      <div class="container">
 
-      <div class="form-intro reveal">
-        <h2>
-          Ce que j'enseigne.<br>
+        <div class="s-label">Démarche</div>
 
-        </h2>
-        <p class="form-intro-right">
-          NDA n°&nbsp;11931240793.
-          Pédagogie pratique, exemples concrets, chaque formation adaptée au niveau des apprenants.
-        </p>
+        <div class="form-intro reveal">
+          <h2>Ma démarche.</h2>
+          <p class="form-intro-right">
+            Écouter et observer avant de dessiner, un réflexe hérité de la sociologie. Puis un double regard design
+            et code pour livrer des interfaces qui tiennent en production.
+          </p>
+        </div>
+
+        <ol class="steps stagger">
+          <li class="step">
+            <span class="step-title">Comprendre</span>
+            <span class="step-desc">Entretiens utilisateurs, ateliers de cadrage avec les parties prenantes,
+              priorisation des besoins (modèle de Kano).</span>
+          </li>
+          <li class="step">
+            <span class="step-title">Cartographier</span>
+            <span class="step-desc">Parcours utilisateurs, architecture de l'information et priorisation des
+              fonctionnalités.</span>
+          </li>
+          <li class="step">
+            <span class="step-title">Concevoir</span>
+            <span class="step-desc">Wireframes basse et haute fidélité, prototypes interactifs sur Figma, itérations
+              avec le client et les développeurs.</span>
+          </li>
+          <li class="step">
+            <span class="step-title">Systématiser</span>
+            <span class="step-desc">Design system : composants, variables, modes et tokens, documentés et prêts pour
+              le Dev Mode.</span>
+          </li>
+          <li class="step">
+            <span class="step-title">Livrer et ajuster</span>
+            <span class="step-desc">Accessibilité RGAA AA, suivi du développement, itérations à partir des retours
+              du terrain.</span>
+          </li>
+        </ol>
       </div>
+    </section>
 
-      <div class="form-cards stagger">
+    <!-- ══ FORMATIONS ════════════════════════════════════════════════════ -->
+    <section id="formations">
+      <div class="container">
 
-        <div class="fc">
-          <div class="fc-accent pink"></div>
-          <span class="fc-icon"><img src="https://img.icons8.com/?size=100&id=Segceu5oDSqd&format=png&color=000000" alt="" srcset=""></span>
-          <h3 class="fc-title">UX/UI Design</h3>
-          <p class="fc-desc">De la recherche utilisateur au prototype haute fidélité. Design Thinking, wireframes, tests
-            utilisateurs on apprend en créant des interfaces qui résolvent de vrais problèmes.</p>
-          <div class="fc-tags">
-            <span class="fc-tag">Figma</span>
-            <span class="fc-tag">Design Thinking</span>
-            <span class="fc-tag">Prototypage</span>
-            <span class="fc-tag">UX Research</span>
-            <span class="fc-tag">Auto layout</span>
+        <div class="s-label">Formations</div>
+
+        <div class="form-intro reveal">
+          <h2>Ce que j'enseigne.</h2>
+          <p class="form-intro-right">
+            Organisme de formation déclaré (NDA n°&nbsp;11931240793). Pédagogie pratique, exemples concrets, chaque
+            formation adaptée au niveau des apprenants : du BTS au Master, adultes en reconversion, designers
+            seniors.
+          </p>
+        </div>
+
+        <div class="form-cards stagger">
+
+          <div class="fc">
+            <div class="fc-accent pink"></div>
+            <span class="fc-icon"><img
+                src="https://img.icons8.com/?size=100&id=Segceu5oDSqd&format=png&color=000000" alt=""></span>
+            <h3 class="fc-title">UX/UI Design</h3>
+            <p class="fc-desc">De la recherche utilisateur au prototype haute fidélité. Design Thinking, wireframes,
+              tests utilisateurs : on apprend en créant des interfaces qui résolvent de vrais problèmes.</p>
+            <div class="fc-tags">
+              <span class="fc-tag">Figma avancé</span>
+              <span class="fc-tag">Design system</span>
+              <span class="fc-tag">Design Thinking</span>
+              <span class="fc-tag">UX Research</span>
+              <span class="fc-tag">IA &amp; MCP Figma</span>
+            </div>
+            <div class="fc-stat">Écoles, organismes et équipes design</div>
           </div>
-          <div class="fc-stat">Débutants & intermédiaires · Entreprises</div>
-        </div>
 
-        <div class="fc">
-          <div class="fc-accent dark"></div>
-          <span class="fc-icon"><img src="https://img.icons8.com/?size=100&id=JhNpRLkmEchl&format=png&color=000000" alt="" srcset=""></span>
-          <h3 class="fc-title">Web Development</h3>
-          <p class="fc-desc">HTML, CSS, JavaScript, SQL. De zéro à la mise en ligne. On code de vraies interfaces, pas
-            des exercices abstraits. Approche projet, apprentissage par la pratique.</p>
-          <div class="fc-tags">
-            <span class="fc-tag">HTML/CSS</span>
-            <span class="fc-tag">JavaScript</span>
-            <span class="fc-tag">Tailwind</span>
-            <span class="fc-tag">Github</span>
+          <div class="fc">
+            <div class="fc-accent dark"></div>
+            <span class="fc-icon"><img
+                src="https://img.icons8.com/?size=100&id=JhNpRLkmEchl&format=png&color=000000" alt=""></span>
+            <h3 class="fc-title">Développement web</h3>
+            <p class="fc-desc">HTML, CSS, JavaScript, SQL. De zéro à la mise en ligne. On code de vraies interfaces,
+              pas des exercices abstraits. Approche projet, apprentissage par la pratique.</p>
+            <div class="fc-tags">
+              <span class="fc-tag">HTML/CSS</span>
+              <span class="fc-tag">JavaScript</span>
+              <span class="fc-tag">Tailwind</span>
+              <span class="fc-tag">Responsive</span>
+              <span class="fc-tag">GitHub</span>
+            </div>
+            <div class="fc-stat">20+ formations livrées</div>
           </div>
-          <div class="fc-stat">20+ formations livrées</div>
-        </div>
 
-        <div class="fc">
-          <div class="fc-accent mid"></div>
-          <span class="fc-icon"><img src="https://img.icons8.com/?size=100&id=cC4Zc57u5hin&format=png&color=000000" alt="" srcset=""></span>
-          <h3 class="fc-title">Accessibilité Web</h3>
-          <p class="fc-desc">Créer des interfaces inclusives et accessibles (WCAG 2.1 AA/AAA, RGAA). Pour que tous les
-            utilisateurs, peu importe leurs capacités, puissent utiliser tes sites et apps sans friction.</p>
-          <div class="fc-tags">
-            <span class="fc-tag">WCAG 2.1</span>
-            <span class="fc-tag">RGAA</span>
-            <span class="fc-tag">Design inclusif</span>
-            <span class="fc-tag">Accessibilité Web</span>
+          <div class="fc">
+            <div class="fc-accent mid"></div>
+            <span class="fc-icon"><img
+                src="https://img.icons8.com/?size=100&id=cC4Zc57u5hin&format=png&color=000000" alt=""></span>
+            <h3 class="fc-title">Accessibilité web</h3>
+            <p class="fc-desc">Créer des interfaces inclusives et accessibles (WCAG 2.1, RGAA). Pour que tous les
+              utilisateurs, quelles que soient leurs capacités, puissent utiliser vos sites et apps sans friction.</p>
+            <div class="fc-tags">
+              <span class="fc-tag">WCAG 2.1</span>
+              <span class="fc-tag">RGAA</span>
+              <span class="fc-tag">Design inclusif</span>
+            </div>
+            <div class="fc-stat">EPSI, Label École, Afpa</div>
           </div>
-          <div class="fc-stat">100% accessible</div>
+
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ══ PROJECTS ══════════════════════════════════════════════════════ -->
-  <section id="projects">
-    <div class="container">
+    <!-- ══ ABOUT ═════════════════════════════════════════════════════════ -->
+    <section id="about">
+      <div class="container">
 
-      <div class="s-label">Projets</div>
+        <div class="s-label">À propos</div>
 
-      <div class="proj-intro reveal">
-        <h2>Le travail concret.</h2>
-        <p class="proj-intro-sub">Des projets de la conception au déploiement : UX, développement, design system.</p>
-      </div>
+        <div class="about-grid">
 
-      <div class="proj-grid stagger">
+          <div class="about-text reveal">
+            <h2>Master en Socio,<br><em>Autodidacte en code</em><br>Designer UX/UI.</h2>
 
-       <!-- Hitting -->
-<div class="proj-card">
-  <div class="proj-img">
-    <img src="HittingCover.webp" alt="Hitting — App mobile boxing"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-    <div class="proj-img-fb" style="display:none; background:#1a0505;">🥊</div>
-  </div>
-  <div class="proj-body">
-    <div class="proj-cat">Mobile App · Softr.io</div>
-    <h3 class="proj-title">Hitting</h3>
-    <p class="proj-desc">App de matching entre boxeurs pour organiser des interclub fights. Design system 40+
-      composants, RGPD compliant, déployée en production.</p>
-    <div class="proj-chips">
-      <span class="proj-chip">Softr.io</span>
-      <span class="proj-chip">Airtable</span>
-      <span class="proj-chip">Figma</span>
-    </div>
-    <a href="https://hitting.fr/" target="_blank" class="proj-link">Voir le projet →</a>
-  </div>
-</div>
+            <p class="about-p">
+              J'ai étudié comment les gens pensent (sociologie). J'ai appris à coder. J'ai maîtrisé le design
+              (Figma, design systems). Aujourd'hui, je conçois des produits et je transmets ce que je sais.
+            </p>
 
-   <!-- Guilhem Angui -->
-<div class="proj-card">
-  <div class="proj-img">
-    <img src="GuilhemAnguiCover.png" alt="Guilhem Angui — Site vitrine boxeur"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-    <div class="proj-img-fb" style="display:none; background:#0e0c0a;">🥊</div>
-  </div>
-  <div class="proj-body">
-    <div class="proj-cat">Web Design · UI/UX</div>
-    <h3 class="proj-title">Guilhem Angui</h3>
-    <p class="proj-desc">Site vitrine pour le boxeur Guilhem Angui. Direction artistique et maquette complète sur
-      Figma, pensée pour porter son image et son parcours sportif.</p>
-    <div class="proj-chips">
-      <span class="proj-chip">Figma</span>
-      <span class="proj-chip">UI Design</span>
-      <span class="proj-chip">Identité sportive</span>
-    </div>
-    <a href="https://www.figma.com/design/65IAlNs9d7R7hwothLiZQO/Site-de-guilhem?node-id=0-1&t=5fxpM1cwNVtCfFQg-1" target="_blank" class="proj-link">Voir le design →</a>
-  </div>
-</div>
+            <p class="about-p">
+              Je ne crois pas à l'apprentissage sans pratique : on apprend en codant, en designant, en créant.
+              C'est la même conviction qui guide mes projets : tester tôt, sur le terrain, avec les vrais
+              utilisateurs.
+            </p>
 
-   <!-- GigiRH -->
-<div class="proj-card">
-  <div class="proj-img">
-    <img src="GigiRhCover.png" alt="GigiRH — Site web RH"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-    <div class="proj-img-fb" style="display:none; background:#050a15;">💼</div>
-  </div>
-  <div class="proj-body">
-    <div class="proj-cat">Web Design · Front-End</div>
-    <h3 class="proj-title">GigiRH</h3>
-    <p class="proj-desc">Site web RH conçu sur Figma, moderne et accessible. Audit accessibilité WCAG complet,
-      déployé sur Wix.</p>
-    <div class="proj-chips">
-      <span class="proj-chip">Figma</span>
-      <span class="proj-chip">Wix</span>            
-    </div>
-    <a href="https://www.figma.com/design/cIOMEtv4sQZdzsE5dJZWNA/Design-system-Gigi-rh?node-id=7-11&t=uvy2ww1N7fD4VghY-1" target="_blank" class="proj-link">Voir le design →</a>
-  </div>
-</div>
-
-      <!-- Amoki -->
-<div class="proj-card">
-  <div class="proj-img">
-    <img src="MockupAmoki.png" alt="Amoki Éditions — App audiobooks"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-    <div class="proj-img-fb" style="display:none; background:#100a00;">📚</div>
-  </div>
-  <div class="proj-body">
-    <div class="proj-cat">iOS App · UX/UI Design</div>
-    <h3 class="proj-title">Amoki Éditions</h3>
-    <p class="proj-desc">App audiobooks iOS. 15 wireframes, 8 prototypes interactifs. Le design a convaincu les
-      investisseurs et la subvention obtenue.</p>
-    <div class="proj-chips">
-      <span class="proj-chip">15 wireframes</span>
-      <span class="proj-chip">Figma</span>
-      <span class="proj-chip">8 prototypes</span>
-      <span class="proj-chip">Subvention ✓</span>
-    </div>
-    <a href="https://www.figma.com/design/8WkIwOBXgCKiMiDE06mGAY/Amoki?node-id=347-1353&t=b7QQU9ddtpI4ohqg-1" target="_blank" class="proj-link">Voir le design →</a>
-  </div>
-</div>
-  </section>
-
-  <!-- ══ ABOUT ═════════════════════════════════════════════════════════ -->
-  <section id="about">
-    <div class="container">
-
-      <div class="s-label">À propos</div>
-
-      <div class="about-grid">
-
-        <div class="about-text reveal">
-          <h2> Master en Socio,<br><em>Autodidacte en code</em><br>Designer UX/UI.</h2>
-          
-          <p class="about-p">
-  J'ai étudié comment les gens pensent (Socio). J'ai appris à coder (autodidacte). 
-  J'ai maîtrisé le design (Figma, Design Systems). Puis j'ai compris que je voulais transmettre ça.
-</p>
-
-<p class="about-p">
-  Développement web + UX/UI Design. 20+ formations. 200+ apprenants.
-  Je crois pas à l'apprentissage sans faire. On apprend en codant, en designant, en créant.
-</p>
-
-          <div class="about-timeline">
-            <div class="tl-line"></div>
-            <div class="tl-row">
-              <div class="tl-year">2013</div>
-              <div class="tl-content">
-                <div class="tl-title">Master en Sociologie</div>
-                <div class="tl-desc">Paris-Descartes. Apprendre à écouter, observer, comprendre les systèmes humains.
+            <div class="about-timeline">
+              <div class="tl-line"></div>
+              <div class="tl-row">
+                <div class="tl-year">2013</div>
+                <div class="tl-content">
+                  <div class="tl-title">Master 2 en Sociologie</div>
+                  <div class="tl-desc">Paris-Descartes. Méthodes d'enquête qualitative : écouter, observer,
+                    comprendre les systèmes humains.</div>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-year">2020</div>
+                <div class="tl-content">
+                  <div class="tl-title">Plongée dans le code</div>
+                  <div class="tl-desc">Titre professionnel Développeur Web / Intégrateur. HTML/CSS, JavaScript,
+                    React, React Native.</div>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-year">2022</div>
+                <div class="tl-content">
+                  <div class="tl-title">UX/UI Design &amp; Design Systems</div>
+                  <div class="tl-desc">Figma, Tokens Studio, accessibilité. Premiers projets professionnels.</div>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-year">2024</div>
+                <div class="tl-content">
+                  <div class="tl-title">Hitting</div>
+                  <div class="tl-desc">Conception et développement d'une app iOS et Android pour les coachs de
+                    boxe.</div>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-year">2025</div>
+                <div class="tl-content">
+                  <div class="tl-title">Formatrice &amp; Designer freelance</div>
+                  <div class="tl-desc">Amoki Éditions. Formations pour INGETIS, HETIC, EPSI, Sup de Vinci, CODA,
+                    ISBE, Afpa, Label École et l'IGN (via Formapack).</div>
+                </div>
+              </div>
+              <div class="tl-row active">
+                <div class="tl-year">2026</div>
+                <div class="tl-content">
+                  <div class="tl-title">Hitting sur les stores</div>
+                  <div class="tl-desc">Publication sur le Google Play Store puis l'App Store (novembre).</div>
                 </div>
               </div>
             </div>
-            <div class="tl-row">
-              <div class="tl-year">2020</div>
-              <div class="tl-content">
-                <div class="tl-title">Plonge dans le code</div>
-                <div class="tl-desc">HTML/CSS, JavaScript, React, React Native. Autodidacte. La tech comme levier.</div>
-              </div>
-            </div>
-            <div class="tl-row">
-              <div class="tl-year">2022</div>
-              <div class="tl-content">
-                <div class="tl-title">UX/UI Design & Design Systems</div>
-                <div class="tl-desc">Figma, Tokens Studio, accessibilité. Premiers projets professionnels.</div>
-              </div>
-            </div>
-            <div class="tl-row active">
-              <div class="tl-year">2025 →</div>
-              <div class="tl-content">
-                <div class="tl-title">Formatrice & Freelance</div>
-                <div class="tl-desc">NDA n°11931240793. En mission.</div>
-                <div class="tl-desc">
-Label École, ISIFA, HETIC, EPSI, INGETIS, CODA.
-</div>
-              </div>
-            </div>
           </div>
-        </div>
 
-        <div class="about-right reveal">
-          <div class="skills-group">
-            <div class="sg-label">Design</div>
-            <div class="sg-badges">
-              <span class="sg-badge featured">Figma</span>
-              <span class="sg-badge featured">Design Systems</span>
-              <span class="sg-badge">UX Research</span>
-              <span class="sg-badge">Prototypage</span>
-              <span class="sg-badge">Accessibilité WCAG</span>
-              <span class="sg-badge">Design Thinking</span>
+          <div class="about-right reveal">
+            <div class="skills-group">
+              <div class="sg-label">Design</div>
+              <div class="sg-badges">
+                <span class="sg-badge featured">Figma</span>
+                <span class="sg-badge featured">Design systems</span>
+                <span class="sg-badge">Tokens Studio</span>
+                <span class="sg-badge">Dev Mode</span>
+                <span class="sg-badge">UX Research</span>
+                <span class="sg-badge">Prototypage</span>
+                <span class="sg-badge">Design Thinking</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="sg-label">Accessibilité</div>
+              <div class="sg-badges">
+                <span class="sg-badge featured">RGAA AA</span>
+                <span class="sg-badge">WCAG 2.1</span>
+                <span class="sg-badge">DSFR</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="sg-label">Développement</div>
+              <div class="sg-badges">
+                <span class="sg-badge">HTML / CSS</span>
+                <span class="sg-badge">JavaScript</span>
+                <span class="sg-badge">Tailwind CSS</span>
+                <span class="sg-badge featured">React Native / Expo</span>
+                <span class="sg-badge">Firebase</span>
+                <span class="sg-badge">Airtable</span>
+                <span class="sg-badge">GitHub</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="sg-label">Formation</div>
+              <div class="sg-badges">
+                <span class="sg-badge">Pédagogie</span>
+                <span class="sg-badge">Ateliers pratiques</span>
+                <span class="sg-badge">Organisme déclaré</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="sg-label">Langues</div>
+              <div class="sg-badges">
+                <span class="sg-badge">Français (natif)</span>
+                <span class="sg-badge">Anglais (courant)</span>
+                <span class="sg-badge">Arabe (courant)</span>
+              </div>
             </div>
           </div>
-          <div class="skills-group">
-            <div class="sg-label">Développement</div>
-            <div class="sg-badges">
-              <span class="sg-badge">HTML / CSS</span>
-              <span class="sg-badge">JavaScript</span>
-              <span class="sg-badge ">React</span>
-              <span class="sg-badge featured">React Native</span>
-              <span class="sg-badge">Firebase</span>
-              <span class="sg-badge">Github</span>
-              <span class="sg-badge featured">Airtable</span>
-            </div>
-          </div>
-          <div class="skills-group">
-            <div class="sg-label">Formation</div>
-            <div class="sg-badges">
-              <span class="sg-badge">Pédagogie</span>              
-              <span class="sg-badge">Ateliers pratiques</span>
-              <span class="sg-badge">Organisme enregistré</span>
-            </div>
-          </div>
-          <div class="skills-group">
-            <div class="sg-label">Langues</div>
-            <div class="sg-badges">
-              <span class="sg-badge">Français (natif)</span>
-              <span class="sg-badge">Anglais (pro)</span>
-              <span class="sg-badge">Arabe (courant)</span>
-            </div>
-          </div>
-        </div>
 
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ══ CONTACT ════════════════════════════════════════════════════════ -->
-  <section id="contact">
-    <div class="container">
+    <!-- ══ CONTACT ════════════════════════════════════════════════════════ -->
+    <section id="contact">
+      <div class="container">
 
-      <div class="s-label">Contact</div>
+        <div class="s-label">Contact</div>
 
-      <div class="contact-wrap">
+        <div class="contact-wrap">
 
-        <div class="contact-left reveal">
-          <h2>
-            Parlons d'un<br>
-            projet <em>qui compte.</em>
-          </h2>
-          <p class="contact-sub">
-            Formation, consulting UX/Product, développement, je travaille avec des personnes
-            qui ont de vrais problèmes à résoudre. Je réponds rapidement.
-          </p>
+          <div class="contact-left reveal">
+            <h2>
+              Parlons d'un<br>
+              projet <em>qui compte.</em>
+            </h2>
+            <p class="contact-sub">
+              Poste ou mission UX/UI, formation, conseil : je travaille avec des personnes qui ont de vrais
+              problèmes à résoudre. Je réponds rapidement.
+            </p>
 
-          <div class="contact-links">
-            <a href="mailto:wassilaamoura8@gmail.com" class="cl-item">
-              <div class="cl-icon">📧</div>
-              <div>
-                <div class="cl-lbl">Email</div>
-                <div class="cl-val">wassilaamoura8@gmail.com</div>
-              </div>
-            </a>
-           
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener" class="cl-item">
-              <div class="cl-icon">💼</div>
-              <div>
-                <div class="cl-lbl">LinkedIn</div>
-                <div class="cl-val">Wassila Amoura</div>
-              </div>
-            </a>
-            <div class="cl-item" style="cursor:default; border-color:#d4f5e2;">
-              <div class="cl-icon" style="background:#e8fdf1;">✅</div>
-              <div>
-                <div class="cl-lbl">Disponibilité</div>
-                <div class="cl-val" style="color:#1a7a45;">Disponible pour missions</div>
+            <div class="contact-links">
+              <a href="mailto:wassilaamoura8@gmail.com" class="cl-item">
+                <div class="cl-icon" aria-hidden="true">📧</div>
+                <div>
+                  <div class="cl-lbl">Email</div>
+                  <div class="cl-val">wassilaamoura8@gmail.com</div>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/wassila-amoura" target="_blank" rel="noopener" class="cl-item">
+                <div class="cl-icon" aria-hidden="true">💼</div>
+                <div>
+                  <div class="cl-lbl">LinkedIn</div>
+                  <div class="cl-val">Wassila Amoura</div>
+                </div>
+              </a>
+              <div class="cl-item" style="cursor:default; border-color:#d4f5e2;">
+                <div class="cl-icon" style="background:#e8fdf1;" aria-hidden="true">✅</div>
+                <div>
+                  <div class="cl-lbl">Disponibilité</div>
+                  <div class="cl-val" style="color:#1a7a45;">Ouverte à un poste ou une mission UX/UI</div>
+                </div>
               </div>
             </div>
           </div>
+
         </div>
-
-        
-
       </div>
-    </div>
-  </section>
+    </section>
+
+  </main>
 
   <!-- ══ FOOTER ════════════════════════════════════════════════════════ -->
   <footer>
     <div class="footer-inner">
       <a class="foot-logo" href="#hero">Wassila<span>.</span></a>
       <span class="foot-copy">
-        Formatrice &amp; Développeuse front-end & ux/ui designeuse · 2026
+        Product Designer UX/UI · Développeuse front-end · Formatrice · 2026
       </span>
     </div>
   </footer>
 
-  <script>
-    /* ── Scroll progress & nav ─────────────────────────────────── */
-    const prog = document.getElementById('prog');
-    const nav = document.getElementById('nav');
-
-    function updateScroll() {
-      const total = document.documentElement.scrollHeight - window.innerHeight;
-      prog.style.width = total > 0 ? (window.scrollY / total * 100) + '%' : '0%';
-      nav.classList.toggle('scrolled', window.scrollY > 40);
-    }
-
-    let ticking = false;
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        requestAnimationFrame(() => { updateScroll(); ticking = false; });
-        ticking = true;
-      }
-    }, { passive: true });
-    updateScroll();
-
-    /* ── IntersectionObserver ──────────────────────────────────── */
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const revObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        revObs.unobserve(e.target);
-      });
-    }, { threshold: 0.1 });
-
-    const stgObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        stgObs.unobserve(e.target);
-      });
-    }, { threshold: 0.07 });
-
-    if (!reduced) {
-      document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
-      document.querySelectorAll('.stagger').forEach(el => stgObs.observe(el));
-    } else {
-      document.querySelectorAll('.reveal, .stagger').forEach(el => el.classList.add('in'));
-    }
-
-    /* ── Form ──────────────────────────────────────────────────── */
-    function handleForm(e) {
-      e.preventDefault();
-      const btn = e.target.querySelector('.form-submit');
-      const orig = btn.textContent;
-      btn.textContent = 'Message envoyé ✓';
-      btn.style.background = '#1a7a45';
-      setTimeout(() => { btn.textContent = orig; btn.style.background = ''; }, 3000);
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 
 </html>
