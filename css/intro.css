@@ -1,0 +1,143 @@
+/* Intro : l'avion écrit « Wassila », puis un cercle s'ouvre sur l'archipel (js/intro.js) */
+#intro {
+  --corps: min(14.5vw, 30vh, 150px);
+  --avion: calc(var(--corps) * 2.5);
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  background: #ffd4e5;
+  color: #16292e;
+  touch-action: none;
+  user-select: none;
+}
+#intro .sillage,
+#intro .contre,
+#intro .vol {
+  position: absolute;
+  inset: 0;
+}
+/* La fenêtre avance avec l'avion, son contenu recule d'autant : le mot reste en place et se dévoile */
+#intro .sillage {
+  overflow: hidden;
+  transform: translateX(calc(-100% - var(--avion)));
+}
+#intro .contre {
+  display: grid;
+  place-items: center;
+  transform: translateX(calc(100% + var(--avion)));
+}
+#intro .vol {
+  transform: translateX(calc(-100% - var(--avion)));
+}
+#intro .mot {
+  font:
+    400 var(--corps) / 1.2 Chango,
+    "Arial Black",
+    sans-serif;
+  white-space: nowrap;
+}
+#intro .courbe {
+  position: absolute;
+  left: calc(100% - var(--avion) * 0.06);
+  top: calc(50% - var(--avion) * 0.2);
+  width: var(--avion);
+  /* Pivote autour de la queue, qui cache le bord du mot en train d'apparaître */
+  transform-origin: 10% 34%;
+}
+#intro svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+#intro .helice {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+#intro.va .sillage {
+  animation: intro-avance 1.25s linear both;
+}
+#intro.va .contre {
+  animation: intro-recule 1.25s linear both;
+}
+#intro.va .vol {
+  animation: intro-avance 1.25s linear both;
+}
+#intro.va .courbe {
+  animation: intro-courbe 1.25s both;
+}
+#intro.va .helice {
+  animation: intro-helice 0.09s linear infinite alternate;
+}
+#intro.va .mot {
+  animation: intro-rebond 0.5s 1.1s ease-in-out both;
+}
+/* Attente : l'avion seul, le temps que la police et la 3D soient prêtes */
+#intro .attente {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#intro .attente svg {
+  width: var(--avion);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #intro .attente svg {
+    animation: intro-flotte 0.9s ease-in-out infinite alternate;
+  }
+  #intro .attente .helice {
+    animation: intro-helice 0.09s linear infinite alternate;
+  }
+}
+@keyframes intro-flotte {
+  from {
+    transform: translateY(5%) rotate(-3deg);
+  }
+  to {
+    transform: translateY(-5%) rotate(1deg);
+  }
+}
+@keyframes intro-avance {
+  from {
+    transform: translateX(calc(-100% - var(--avion)));
+  }
+  to {
+    transform: translateX(calc(var(--avion) * 0.1));
+  }
+}
+@keyframes intro-recule {
+  from {
+    transform: translateX(calc(100% + var(--avion)));
+  }
+  to {
+    transform: translateX(calc(var(--avion) * -0.1));
+  }
+}
+@keyframes intro-courbe {
+  from {
+    transform: translateY(calc(var(--avion) * 0.16)) rotate(-10deg);
+    animation-timing-function: ease-out;
+  }
+  50% {
+    transform: translateY(calc(var(--avion) * -0.03)) rotate(-1deg);
+    animation-timing-function: ease-in;
+  }
+  to {
+    transform: translateY(calc(var(--avion) * 0.08)) rotate(8deg);
+  }
+}
+@keyframes intro-helice {
+  to {
+    transform: scaleY(0.25);
+  }
+}
+@keyframes intro-rebond {
+  35% {
+    transform: scale(1.08);
+  }
+  70% {
+    transform: scale(0.975);
+  }
+}

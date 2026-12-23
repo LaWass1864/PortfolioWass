@@ -1,504 +1,820 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wassila Amoura — Product Designer UX/UI</title>
-  <meta name="description"
-    content="Portfolio de Wassila Amoura, Product Designer UX/UI : design system, accessibilité RGAA et double profil design et front-end. Études de cas Hitting et Amoki Éditions.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Righteous&display=swap"
-    rel="stylesheet">
-  <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=3oZSqVzWy9HH&format=png&color=000000"
-    type="image/x-icon">
-  <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
-  <a class="skip-link" href="#projects">Aller aux projets</a>
-  <div id="prog"></div>
-
-  <!-- ══ NAV ══════════════════════════════════════════════════════════ -->
-  <nav id="nav" aria-label="Navigation principale">
-    <a class="nav-logo" href="#hero">Wassila<span>.</span></a>
-    <ul class="nav-links">
-      <li><a href="#projects">Projets</a></li>
-      <li><a href="#demarche">Démarche</a></li>
-      <li><a href="#formations">Formations</a></li>
-      <li><a href="#about">À propos</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <main>
-
-    <!-- ══ HERO ══════════════════════════════════════════════════════════ -->
-    <section id="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-left">
-            <p class="hero-eyebrow">Product Designer UX/UI · Design System &amp; Accessibilité RGAA</p>
-            <h1 class="hero-name">
-              <span class="ln"><span>Wassila</span></span>
-              <span class="ln"><span>Amoura.</span></span>
-            </h1>
-
-            <p class="hero-bio">
-              Je conçois des produits numériques <em>de la recherche utilisateur jusqu'à la mise en production</em>.
-              Mon double profil design et front-end facilite le travail avec les développeurs, et je forme des
-              designers au Figma avancé et à l'accessibilité.
-            </p>
-
-            <div class="hero-actions">
-              <a href="#projects" class="btn-primary">Voir les projets →</a>
-              <a href="#contact" class="btn-ghost">Me contacter</a>
-            </div>
-
-            <div class="hero-stats stagger">
-              <div class="hs-item">
-                <div class="hs-num">3<span>+</span></div>
-                <div class="hs-lbl">Projets en production</div>
-              </div>
-              <div class="hs-item">
-                <div class="hs-num">20<span>+</span></div>
-                <div class="hs-lbl">Formations livrées</div>
-              </div>
-              <div class="hs-item">
-                <div class="hs-num">200<span>+</span></div>
-                <div class="hs-lbl">Apprenants formés</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-right">
-            <div class="hero-photo-bg">
-              <img src="me.png" alt="Portrait illustré de Wassila Amoura">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══ PROJECTS ══════════════════════════════════════════════════════ -->
-    <section id="projects">
-      <div class="container">
-
-        <div class="s-label">Projets</div>
-
-        <div class="proj-intro reveal">
-          <h2>Le travail concret.</h2>
-          <p class="proj-intro-sub">De la recherche utilisateur à la mise en production : parcours, design system,
-            accessibilité et développement.</p>
-        </div>
-
-        <div class="proj-grid stagger">
-
-          <!-- Hitting -->
-          <article class="proj-card">
-            <div class="proj-img">
-              <img src="HittingCover.webp" alt="Écrans de l'application Hitting : tableau de bord du coach et liste des galas de boxe">
-            </div>
-            <div class="proj-body">
-              <div class="proj-cat">App iOS &amp; Android · Product Design &amp; Dev</div>
-              <h3 class="proj-title">Hitting</h3>
-              <p class="proj-desc">App qui aide les coachs de boxe à organiser des interclubs et à trouver des
-                adversaires compatibles. De la discovery à la publication sur les stores : 24 coachs inscrits et
-                70 matchs compatibles identifiés.</p>
-              <div class="proj-chips">
-                <span class="proj-chip">Figma</span>
-                <span class="proj-chip">Design system</span>
-                <span class="proj-chip">React Native</span>
-                <span class="proj-chip">Firebase</span>
-              </div>
-              <div class="proj-actions">
-                <a href="hitting.html" class="proj-link">Lire l'étude de cas →</a>
-                <a href="https://hitting.fr/" target="_blank" rel="noopener" class="proj-link">Site de l'app ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Amoki -->
-          <article class="proj-card">
-            <div class="proj-img">
-              <img src="MockupAmoki.png" alt="Écrans de l'application iOS Amoki Éditions : histoires audio illustrées et paiement">
-            </div>
-            <div class="proj-body">
-              <div class="proj-cat">App iOS · UX/UI Design</div>
-              <h3 class="proj-title">Amoki Éditions</h3>
-              <p class="proj-desc">App de livres audio aux parcours transactionnels complexes. 15 wireframes,
-                8 prototypes, un design system dédié et une interface conforme RGAA AA, qui a permis d'obtenir une
-                subvention publique.</p>
-              <div class="proj-chips">
-                <span class="proj-chip">Figma</span>
-                <span class="proj-chip">Recherche utilisateur</span>
-                <span class="proj-chip">RGAA AA</span>
-                <span class="proj-chip">Subvention ✓</span>
-              </div>
-              <div class="proj-actions">
-                <a href="amoki.html" class="proj-link">Lire l'étude de cas →</a>
-                <a href="https://www.figma.com/design/8WkIwOBXgCKiMiDE06mGAY/Amoki?node-id=347-1353&t=b7QQU9ddtpI4ohqg-1"
-                  target="_blank" rel="noopener" class="proj-link">Figma ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- GigiRH -->
-          <article class="proj-card">
-            <div class="proj-img">
-              <img src="GigiRhCover.png" alt="Couverture du projet Gigi RH">
-            </div>
-            <div class="proj-body">
-              <div class="proj-cat">Web Design · Design System</div>
-              <h3 class="proj-title">GigiRH</h3>
-              <p class="proj-desc">Site web RH conçu sur Figma avec son design system, moderne et accessible.
-                Audit d'accessibilité WCAG complet, mis en ligne sur Wix.</p>
-              <div class="proj-chips">
-                <span class="proj-chip">Figma</span>
-                <span class="proj-chip">Audit WCAG</span>
-                <span class="proj-chip">Wix</span>
-              </div>
-              <div class="proj-actions">
-                <a href="https://www.figma.com/design/cIOMEtv4sQZdzsE5dJZWNA/Design-system-Gigi-rh?node-id=7-11&t=uvy2ww1N7fD4VghY-1"
-                  target="_blank" rel="noopener" class="proj-link">Voir le design ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Guilhem Angui -->
-          <article class="proj-card">
-            <div class="proj-img">
-              <div class="proj-cover-type" role="img" aria-label="Couverture du projet Guilhem Angui">
-                <strong>Guilhem Angui</strong>
-                <span>Site vitrine · Boxe</span>
-              </div>
-            </div>
-            <div class="proj-body">
-              <div class="proj-cat">Web Design · UI</div>
-              <h3 class="proj-title">Guilhem Angui</h3>
-              <p class="proj-desc">Site vitrine pour le boxeur Guilhem Angui. Direction artistique et maquette
-                complète sur Figma, pensées pour porter son image et son parcours sportif.</p>
-              <div class="proj-chips">
-                <span class="proj-chip">Figma</span>
-                <span class="proj-chip">UI Design</span>
-                <span class="proj-chip">Identité sportive</span>
-              </div>
-              <div class="proj-actions">
-                <a href="https://www.figma.com/design/65IAlNs9d7R7hwothLiZQO/Site-de-guilhem?node-id=0-1&t=5fxpM1cwNVtCfFQg-1"
-                  target="_blank" rel="noopener" class="proj-link">Voir le design ↗</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ══ DÉMARCHE ══════════════════════════════════════════════════════ -->
-    <section id="demarche">
-      <div class="container">
-
-        <div class="s-label">Démarche</div>
-
-        <div class="form-intro reveal">
-          <h2>Ma démarche.</h2>
-          <p class="form-intro-right">
-            Écouter et observer avant de dessiner, un réflexe hérité de la sociologie. Puis un double regard design
-            et code pour livrer des interfaces qui tiennent en production.
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wassila Amoura, UX/UI designer, développeuse et formatrice</title>
+    <meta
+      name="description"
+      content="Wassila Amoura, formatrice, UX/UI designer et développeuse web. Visitez mes projets d’île en île : Hitting, Amoki, formations, design et web."
+    />
+    <meta property="og:title" content="L’archipel de Wassila" />
+    <meta
+      property="og:description"
+      content="Portfolio de Wassila Amoura, formatrice, UX/UI designer et développeuse web."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lawass1864.github.io/PortfolioWass/" />
+    <meta property="og:image" content="https://lawass1864.github.io/PortfolioWass/img/partage.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/chango.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/intro.css" />
+    <script src="js/intro.js"></script>
+  </head>
+  <body>
+    <canvas id="mer" aria-hidden="true"></canvas>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#hitting">Hitting</a><a href="#amoki">Amoki</a
+      ><a href="#formation">Formation</a><a href="#design">Design</a><a href="#web">Web</a
+      ><a href="#contact">Contact</a>
+    </nav>
+    <main>
+      <section id="accueil">
+        <div>
+          <h1>Wassila Amoura</h1>
+          <p>
+            Formatrice, UX/UI designer et développeuse web. Montez à bord, je vous fais visiter mes projets.
           </p>
+          <button class="btn" type="button" data-page="qui-suis-je">Qui suis-je&nbsp;?</button>
         </div>
+        <p class="bas">Faites défiler pour décoller</p>
+      </section>
+      <section id="hitting">
+        <div>
+          <h2>Hitting</h2>
+          <p>
+            L’application iOS et Android qui trouve à chaque boxeur un adversaire dans un autre club. Je l’ai
+            conçue et développée pour un coach de boxe.
+          </p>
+          <div class="deux">
+            <button class="btn" type="button" data-page="etude-hitting">Lire l’étude de cas</button
+            ><a href="https://hitting.fr/" target="_blank" rel="noopener">Visiter hitting.fr</a>
+          </div>
+        </div>
+      </section>
+      <section id="amoki">
+        <div>
+          <h2>Amoki Éditions</h2>
+          <p>
+            Des livres audio illustrés pour les enfants, dans une application iOS simple à écouter et conçue
+            selon le RGAA.
+          </p>
+          <div class="deux">
+            <button class="btn" type="button" data-page="etude-amoki">Lire l’étude de cas</button
+            ><a
+              href="https://www.figma.com/design/8WkIwOBXgCKiMiDE06mGAY/Amoki?node-id=347-1353"
+              target="_blank"
+              rel="noopener"
+              >Ouvrir les maquettes</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="formation">
+        <div>
+          <h2>Formation</h2>
+          <p>
+            Plus de 200 apprenants formés au design, au développement web et à l’accessibilité. On manipule,
+            on se trompe, on corrige.
+          </p>
+          <button class="btn" type="button" data-page="formations">Voir mes formations</button>
+        </div>
+      </section>
+      <section id="design">
+        <div>
+          <h2>Design</h2>
+          <p>De la recherche utilisateur au design system, avec des maquettes prêtes à être développées.</p>
+          <button class="btn" type="button" data-page="ux-ui">Voir ma façon de travailler</button>
+        </div>
+      </section>
+      <section id="web">
+        <div>
+          <h2>Web</h2>
+          <p>
+            HTML, CSS, JavaScript et React Native, jusqu’à la mise en ligne ou la publication sur les stores.
+          </p>
+          <button class="btn" type="button" data-page="code">Voir ce que je code</button>
+        </div>
+      </section>
+      <section id="contact">
+        <div>
+          <h2>On se pose ici ?</h2>
+          <p>
+            Je suis disponible pour des formations, des sites, et un poste ou une mission longue en UX/UI.
+          </p>
+          <p><a class="m" href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a></p>
+        </div>
+      </section>
+    </main>
+    <button class="retour" id="retour" type="button">Retour à l’archipel</button>
+    <article class="page" id="p-hitting" aria-label="Étude de cas Hitting" inert>
+      <header class="hero">
+        <div class="w">
+          <div class="t">
+            <h1 tabindex="-1">Hitting</h1>
+            <p>
+              Trouver le bon adversaire pour chaque boxeur, dans un autre club, sans y passer ses soirées.
+            </p>
+            <a class="btn" href="https://hitting.fr/" target="_blank" rel="noopener">Visiter hitting.fr</a>
+          </div>
+          <div class="tel">
+            <img
+              src="img/ecran-accueil.webp"
+              width="702"
+              height="1519"
+              alt="Tableau de bord du coach : total des combats, taux de victoire et prochains événements"
+            /><img
+              src="img/ecran-adversaires.webp"
+              width="702"
+              height="1519"
+              alt="Liste des adversaires potentiels d’un boxeur, avec leur catégorie, leur club et leur palmarès"
+            />
+          </div>
+        </div>
+      </header>
+      <div class="fa">
+        <dl class="w">
+          <div>
+            <dt>Mon rôle</dt>
+            <dd>UX/UI designer et développeuse, en freelance</dd>
+          </div>
+          <div>
+            <dt>Client</dt>
+            <dd>Un coach de boxe</dd>
+          </div>
+          <div>
+            <dt>Durée</dt>
+            <dd>Depuis avril 2025</dd>
+          </div>
+          <div>
+            <dt>Plateformes</dt>
+            <dd>iOS et Android</dd>
+          </div>
+        </dl>
+      </div>
 
-        <ol class="steps stagger">
-          <li class="step">
-            <span class="step-title">Comprendre</span>
-            <span class="step-desc">Entretiens utilisateurs, ateliers de cadrage avec les parties prenantes,
-              priorisation des besoins (modèle de Kano).</span>
+      <div>
+        <section class="w s pb">
+          <h2>Tout se jouait au téléphone et de mémoire</h2>
+          <div>
+            <p>
+              Pour organiser un interclub, un coach doit trouver à chacun de ses boxeurs un adversaire du même
+              gabarit et du même niveau, dans un autre club. Il faut appeler, comparer, rappeler, puis
+              recommencer quand quelqu’un se désiste.
+            </p>
+            <p>
+              Hitting rassemble ce travail : les coachs inscrivent leurs boxeurs, l’application propose des
+              adversaires de la même catégorie avec leur palmarès, et chaque demande laisse une trace.
+            </p>
+          </div>
+        </section>
+
+        <section class="demo s">
+          <div class="w">
+            <div class="dd">
+              <div>
+                <h2>Essayez le matching</h2>
+                <p>Vous êtes coach. Pour quel boxeur cherchez-vous un combat ?</p>
+                <div class="ch" id="ch" role="group" aria-label="Vos boxeurs"></div>
+                <p class="bilan" id="bi" aria-live="polite"></p>
+                <ul class="li" id="li"></ul>
+              </div>
+              <figure>
+                <img
+                  src="img/ecran-adversaires.webp"
+                  width="702"
+                  height="1519"
+                  alt="Le même écran dans l’application Hitting"
+                />
+                <figcaption class="soft">Le même écran dans l’application</figcaption>
+              </figure>
+            </div>
+            <p class="soft" style="margin-top: 18px">
+              Boxeurs fictifs et règles simplifiées pour la démonstration. Dans toutes les captures, les
+              boxeurs, leurs photos, les clubs et le gala sont inventés.
+            </p>
+          </div>
+        </section>
+
+        <section class="w s">
+          <h2>Des entretiens jusqu’aux stores</h2>
+          <p>
+            J’ai tenu le projet de bout en bout, ce qui m’a évité de dessiner des écrans impossibles à
+            construire.
+          </p>
+          <ol class="et">
+            <li>
+              <h3>Comprendre</h3>
+              <p>Entretiens avec des coachs, parcours utilisateurs et choix des fonctions prioritaires.</p>
+            </li>
+            <li>
+              <h3>Concevoir</h3>
+              <p>
+                Wireframes, prototypes Figma et design system de plus de 40 composants, revus après les
+                retours du terrain.
+              </p>
+            </li>
+            <li>
+              <h3>Développer</h3>
+              <p>L’application en React Native et Expo, les données avec Firebase et Airtable.</p>
+            </li>
+            <li>
+              <h3>Publier</h3>
+              <p>Google Play, puis App Store en novembre 2026. Des mises à jour régulières depuis.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="w de" style="padding-bottom: clamp(40px, 5vw, 72px)">
+          <h2>Trois décisions de design</h2>
+          <article>
+            <div>
+              <h3>Chercher son club au lieu de l’écrire</h3>
+              <p>
+                Un même club peut s’écrire de cinq façons. À l’inscription, le coach le choisit donc parmi
+                1&nbsp;175 clubs géolocalisés, en France et en outre-mer. Les adversaires proposés viennent ainsi
+                vraiment d’un autre club.
+              </p>
+            </div>
+            <div class="cp">
+              <div>
+                <h4 class="n">En texte libre</h4>
+                <div class="bx">Boxing club du Canal</div>
+                <div class="bx">BC Canal</div>
+                <div class="bx">boxe canal port-canal</div>
+                <small>Trois clubs pour l’application, un seul en réalité.</small>
+              </div>
+              <div>
+                <h4 class="o">Dans l’application</h4>
+                <img
+                  src="img/ecran-clubs.webp"
+                  width="760"
+                  height="1169"
+                  alt="Feuille Sélectionner votre club : recherche par nom ou ville parmi 1&nbsp;175 clubs"
+                /><small>Une recherche par nom ou par ville, une fiche unique par club.</small>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h3>Demander plus, mais seulement l’essentiel</h3>
+              <p>
+                On conseille souvent de raccourcir les formulaires. Ici, un poids manquant donne un mauvais
+                adversaire. J’ai donc rendu obligatoires les champs dont le matching a besoin, ainsi que la
+                licence.
+              </p>
+            </div>
+            <div class="cp">
+              <div>
+                <h4 class="n">Tout est facultatif</h4>
+                <div class="bx">Nom : Sami B.</div>
+                <div class="bx soft">Poids : non renseigné</div>
+                <small>Le boxeur est créé, mais aucun combat fiable n’est possible.</small>
+              </div>
+              <div>
+                <h4 class="o">Dans l’application</h4>
+                <img
+                  src="img/ecran-formulaire.webp"
+                  width="760"
+                  height="1169"
+                  alt="Formulaire Ajouter un boxeur : les champs manquants sont encadrés et listés dans un message"
+                /><small>Ce qui manque est listé en toutes lettres et encadré dans le formulaire.</small>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h3>Ne jamais compter sur la couleur seule</h3>
+              <p>
+                Une salle de boxe est mal éclairée, le téléphone passe de main en main, et certains coachs
+                distinguent mal les couleurs. Dans le design system, chaque information colorée est donc
+                doublée d’une lettre ou d’un mot.
+              </p>
+            </div>
+            <div class="cp">
+              <div>
+                <h4 class="n">Couleur seule</h4>
+                <div class="bx"><i class="pt F"></i>Lina M.</div>
+                <div class="bx"><i class="pt"></i>Sami B.</div>
+                <small>Que veut dire l’orange ?</small>
+              </div>
+              <div>
+                <h4 class="o">Mon choix</h4>
+                <div class="bx"><span class="hf F">F</span>Lina M.</div>
+                <div class="bx"><span class="hf">H</span>Sami B.</div>
+                <small>On comprend même en noir et blanc.</small>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="ap s">
+          <div class="w">
+            <h2>Refusée par Apple, puis acceptée</h2>
+            <div>
+              <p>
+                L’App Store a rejeté l’application plusieurs fois. J’ai corrigé chaque point, et j’en ai tiré
+                une règle : je lis les conditions des stores avant de dessiner la connexion et le paiement,
+                pas après.
+              </p>
+              <ol>
+                <li>
+                  <b>Refus</b
+                  ><span>La connexion avec un compte tiers ne respectait pas les règles d’Apple.</span>
+                </li>
+                <li><b>Refus</b><span>La présentation des abonnements non plus.</span></li>
+                <li><b>Acceptée</b><span>Le 6 novembre 2026.</span></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="w s">
+          <h2>Où en est Hitting</h2>
+          <div class="num">
+            <div><b>24</b>coachs inscrits</div>
+            <div><b>135</b>inscriptions de boxeurs traitées</div>
+            <div><b>70</b>matchs compatibles identifiés</div>
+          </div>
+          <p class="soft">Chiffres de décembre 2026.</p>
+        </section>
+      </div>
+      <footer class="fin s">
+        <div class="w">
+          <div>
+            <h2>Un projet à construire ?</h2>
+            <p>Wassila Amoura, <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a></p>
+          </div>
+          <a class="btn" href="https://hitting.fr/" target="_blank" rel="noopener">Visiter hitting.fr</a>
+        </div>
+      </footer>
+
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="etude-amoki">Île suivante : Amoki</button>
+      </div>
+    </article>
+    <article class="page" id="p-formations" aria-label="Formations" inert>
+      <div class="in un">
+        <h1 tabindex="-1">Formations</h1>
+        <p>
+          Mes cours se passent les mains sur le clavier. On manipule, on se trompe, on corrige, et chacun
+          repart avec un projet terminé.
+        </p>
+        <div class="nb">
+          <div><b>200+</b>apprenants formés</div>
+          <div><b>20+</b>formations livrées</div>
+        </div>
+      </div>
+      <section class="in" aria-labelledby="t-th">
+        <h2 id="t-th">Ce que j’enseigne</h2>
+        <div class="th" id="themes"></div>
+      </section>
+      <section class="exo" aria-labelledby="t-ex">
+        <div class="in">
+          <div>
+            <h2 id="t-ex">Essayez un exercice</h2>
+            <p>
+              Un avant-goût de mes cours d’accessibilité : lequel de ces boutons tout le monde peut-il lire ?
+            </p>
+            <p class="rep" id="rep" aria-live="polite"></p>
+          </div>
+          <div class="ch" id="choix"></div>
+        </div>
+      </section>
+      <section class="in met" aria-labelledby="t-me">
+        <h2 id="t-me">Comment se passe un cours</h2>
+        <ol>
+          <li>
+            <h3>Je montre le résultat</h3>
+            <p>On voit d’abord où l’on va, avant d’ouvrir le logiciel.</p>
           </li>
-          <li class="step">
-            <span class="step-title">Cartographier</span>
-            <span class="step-desc">Parcours utilisateurs, architecture de l'information et priorisation des
-              fonctionnalités.</span>
+          <li>
+            <h3>J’explique comment</h3>
+            <p>Avec un extrait de film ou de série, ou un fait d’actualité, pour que l’idée reste.</p>
           </li>
-          <li class="step">
-            <span class="step-title">Concevoir</span>
-            <span class="step-desc">Wireframes basse et haute fidélité, prototypes interactifs sur Figma, itérations
-              avec le client et les développeurs.</span>
+          <li>
+            <h3>À vous de jouer</h3>
+            <p>Chacun refait, essaie, se trompe et pose ses questions.</p>
           </li>
-          <li class="step">
-            <span class="step-title">Systématiser</span>
-            <span class="step-desc">Design system : composants, variables, modes et tokens, documentés et prêts pour
-              le Dev Mode.</span>
-          </li>
-          <li class="step">
-            <span class="step-title">Livrer et ajuster</span>
-            <span class="step-desc">Accessibilité RGAA AA, suivi du développement, itérations à partir des retours
-              du terrain.</span>
+          <li>
+            <h3>Un projet à rendre</h3>
+            <p>Une page en ligne, une maquette ou un design system, à garder ensuite.</p>
           </li>
         </ol>
+      </section>
+      <section class="in ou" aria-labelledby="t-ou">
+        <h2 id="t-ou">Où j’ai enseigné</h2>
+        <ul id="lieux"></ul>
+      </section>
+      <footer class="fin">
+        <div class="in">
+          <div>
+            <h2>Besoin d’une formatrice ?</h2>
+            <p><a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a></p>
+            <p>Organisme de formation déclaré, NDA n° 11931240793</p>
+          </div>
+          <button class="cap" id="copie" type="button" style="--k: #f49f51">Copier l’adresse</button>
+        </div>
+      </footer>
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="ux-ui">Île suivante : Design</button>
       </div>
-    </section>
-
-    <!-- ══ FORMATIONS ════════════════════════════════════════════════════ -->
-    <section id="formations">
-      <div class="container">
-
-        <div class="s-label">Formations</div>
-
-        <div class="form-intro reveal">
-          <h2>Ce que j'enseigne.</h2>
-          <p class="form-intro-right">
-            Organisme de formation déclaré (NDA n°&nbsp;11931240793). Pédagogie pratique, exemples concrets, chaque
-            formation adaptée au niveau des apprenants : du BTS au Master, adultes en reconversion, designers
-            seniors.
+    </article>
+    <article class="page pz" id="p-amoki" style="--f: #ef3726" aria-label="Étude de cas Amoki Éditions" inert>
+      <header class="tt rouge">
+        <div class="l">
+          <h1 tabindex="-1">Amoki Éditions</h1>
+          <p>Des histoires à écouter, qu’un enfant ouvre seul et qu’un parent garde en main.</p>
+        </div>
+        <img
+          src="img/amoki-ecrans.webp"
+          width="1500"
+          height="883"
+          alt="Quatre écrans de l’application : une histoire illustrée, la confirmation d’un achat, la cartothèque et le lecteur avec contrôle parental"
+        />
+      </header>
+      <dl class="fiche">
+        <div>
+          <dt>Mon rôle</dt>
+          <dd>UX/UI design</dd>
+        </div>
+        <div>
+          <dt>Client</dt>
+          <dd>Amoki Éditions</dd>
+        </div>
+        <div>
+          <dt>Période</dt>
+          <dd>Mai 2025</dd>
+        </div>
+        <div>
+          <dt>Plateforme</dt>
+          <dd>iOS</dd>
+        </div>
+      </dl>
+      <section class="l deuxc">
+        <h2>Deux publics, un seul écran</h2>
+        <div>
+          <p>
+            L’enfant veut son histoire tout de suite. Le parent paie et veut garder le contrôle. Certaines
+            histoires se débloquent après un achat, et tout devait rester accessible.
+          </p>
+          <p>
+            Mon travail a été de garder trois gestes simples, découvrir, acheter et écouter, malgré ce qui se
+            passe derrière.
           </p>
         </div>
-
-        <div class="form-cards stagger">
-
-          <div class="fc">
-            <div class="fc-accent pink"></div>
-            <span class="fc-icon"><img
-                src="https://img.icons8.com/?size=100&id=Segceu5oDSqd&format=png&color=000000" alt=""></span>
-            <h3 class="fc-title">UX/UI Design</h3>
-            <p class="fc-desc">De la recherche utilisateur au prototype haute fidélité. Design Thinking, wireframes,
-              tests utilisateurs : on apprend en créant des interfaces qui résolvent de vrais problèmes.</p>
-            <div class="fc-tags">
-              <span class="fc-tag">Figma avancé</span>
-              <span class="fc-tag">Design system</span>
-              <span class="fc-tag">Design Thinking</span>
-              <span class="fc-tag">UX Research</span>
-              <span class="fc-tag">IA &amp; MCP Figma</span>
-            </div>
-            <div class="fc-stat">Écoles, organismes et équipes design</div>
+      </section>
+      <section class="fond">
+        <div class="l deuxc">
+          <div>
+            <h2>Essayez le parcours</h2>
+            <p id="am-t" aria-live="polite"></p>
+            <ol class="pas" id="am-p"></ol>
+            <p class="nt">Histoire inventée et parcours simplifié pour la démonstration.</p>
           </div>
-
-          <div class="fc">
-            <div class="fc-accent dark"></div>
-            <span class="fc-icon"><img
-                src="https://img.icons8.com/?size=100&id=JhNpRLkmEchl&format=png&color=000000" alt=""></span>
-            <h3 class="fc-title">Développement web</h3>
-            <p class="fc-desc">HTML, CSS, JavaScript, SQL. De zéro à la mise en ligne. On code de vraies interfaces,
-              pas des exercices abstraits. Approche projet, apprentissage par la pratique.</p>
-            <div class="fc-tags">
-              <span class="fc-tag">HTML/CSS</span>
-              <span class="fc-tag">JavaScript</span>
-              <span class="fc-tag">Tailwind</span>
-              <span class="fc-tag">Responsive</span>
-              <span class="fc-tag">GitHub</span>
-            </div>
-            <div class="fc-stat">20+ formations livrées</div>
-          </div>
-
-          <div class="fc">
-            <div class="fc-accent mid"></div>
-            <span class="fc-icon"><img
-                src="https://img.icons8.com/?size=100&id=cC4Zc57u5hin&format=png&color=000000" alt=""></span>
-            <h3 class="fc-title">Accessibilité web</h3>
-            <p class="fc-desc">Créer des interfaces inclusives et accessibles (WCAG 2.1, RGAA). Pour que tous les
-              utilisateurs, quelles que soient leurs capacités, puissent utiliser vos sites et apps sans friction.</p>
-            <div class="fc-tags">
-              <span class="fc-tag">WCAG 2.1</span>
-              <span class="fc-tag">RGAA</span>
-              <span class="fc-tag">Design inclusif</span>
-            </div>
-            <div class="fc-stat">EPSI, Label École, Afpa</div>
-          </div>
-
+          <div class="mini" id="am-e"></div>
         </div>
+      </section>
+      <section class="l">
+        <h2>Du plan de l’application au design system</h2>
+        <ol class="et4">
+          <li>
+            <h3>Structurer</h3>
+            <p>Architecture de l’application et parcours clés : découverte, achat, écoute.</p>
+          </li>
+          <li>
+            <h3>Valider</h3>
+            <p>Recherche utilisateur sur ces parcours, avant de passer à la haute fidélité.</p>
+          </li>
+          <li>
+            <h3>Concevoir</h3>
+            <p>Des wireframes aux prototypes interactifs, puis aux maquettes finales.</p>
+          </li>
+          <li>
+            <h3>Systématiser</h3>
+            <p>
+              Composants, styles et règles d’usage, pour garder les écrans cohérents et aider les
+              développeurs.
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section class="l">
+        <h2>Ce que ça a donné</h2>
+        <dl class="gros" style="--g: #c92a1a">
+          <div>
+            <dt>wireframes</dt>
+            <dd>15</dd>
+          </div>
+          <div>
+            <dt>prototypes interactifs</dt>
+            <dd>8</dd>
+          </div>
+          <div>
+            <dt>niveau RGAA visé et obtenu</dt>
+            <dd>AA</dd>
+          </div>
+        </dl>
+        <p class="fort">
+          L’interface a convaincu les investisseurs, et sa conformité RGAA AA a permis d’obtenir une
+          subvention publique.
+        </p>
+        <a
+          class="btn"
+          href="https://www.figma.com/design/8WkIwOBXgCKiMiDE06mGAY/Amoki?node-id=347-1353"
+          target="_blank"
+          rel="noopener"
+          >Ouvrir les maquettes dans Figma</a
+        >
+      </section>
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="formations">Île suivante : Formations</button>
       </div>
-    </section>
+    </article>
 
-    <!-- ══ ABOUT ═════════════════════════════════════════════════════════ -->
-    <section id="about">
-      <div class="container">
-
-        <div class="s-label">À propos</div>
-
-        <div class="about-grid">
-
-          <div class="about-text reveal">
-            <h2>Master en Socio,<br><em>Autodidacte en code</em><br>Designer UX/UI.</h2>
-
-            <p class="about-p">
-              J'ai étudié comment les gens pensent (sociologie). J'ai appris à coder. J'ai maîtrisé le design
-              (Figma, design systems). Aujourd'hui, je conçois des produits et je transmets ce que je sais.
-            </p>
-
-            <p class="about-p">
-              Je ne crois pas à l'apprentissage sans pratique : on apprend en codant, en designant, en créant.
-              C'est la même conviction qui guide mes projets : tester tôt, sur le terrain, avec les vrais
-              utilisateurs.
-            </p>
-
-            <div class="about-timeline">
-              <div class="tl-line"></div>
-              <div class="tl-row">
-                <div class="tl-year">2013</div>
-                <div class="tl-content">
-                  <div class="tl-title">Master 2 en Sociologie</div>
-                  <div class="tl-desc">Paris-Descartes. Méthodes d'enquête qualitative : écouter, observer,
-                    comprendre les systèmes humains.</div>
-                </div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-year">2020</div>
-                <div class="tl-content">
-                  <div class="tl-title">Plongée dans le code</div>
-                  <div class="tl-desc">Titre professionnel Développeur Web / Intégrateur. HTML/CSS, JavaScript,
-                    React, React Native.</div>
-                </div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-year">2022</div>
-                <div class="tl-content">
-                  <div class="tl-title">UX/UI Design &amp; Design Systems</div>
-                  <div class="tl-desc">Figma, Tokens Studio, accessibilité. Premiers projets professionnels.</div>
-                </div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-year">2024</div>
-                <div class="tl-content">
-                  <div class="tl-title">Hitting</div>
-                  <div class="tl-desc">Conception et développement d'une app iOS et Android pour les coachs de
-                    boxe.</div>
-                </div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-year">2025</div>
-                <div class="tl-content">
-                  <div class="tl-title">Formatrice &amp; Designer freelance</div>
-                  <div class="tl-desc">Amoki Éditions. Formations pour INGETIS, HETIC, EPSI, Sup de Vinci, CODA,
-                    ISBE, Afpa, Label École et l'IGN (via Formapack).</div>
-                </div>
-              </div>
-              <div class="tl-row active">
-                <div class="tl-year">2026</div>
-                <div class="tl-content">
-                  <div class="tl-title">Hitting sur les stores</div>
-                  <div class="tl-desc">Publication sur le Google Play Store puis l'App Store (novembre).</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-right reveal">
-            <div class="skills-group">
-              <div class="sg-label">Design</div>
-              <div class="sg-badges">
-                <span class="sg-badge featured">Figma</span>
-                <span class="sg-badge featured">Design systems</span>
-                <span class="sg-badge">Tokens Studio</span>
-                <span class="sg-badge">Dev Mode</span>
-                <span class="sg-badge">UX Research</span>
-                <span class="sg-badge">Prototypage</span>
-                <span class="sg-badge">Design Thinking</span>
-              </div>
-            </div>
-            <div class="skills-group">
-              <div class="sg-label">Accessibilité</div>
-              <div class="sg-badges">
-                <span class="sg-badge featured">RGAA AA</span>
-                <span class="sg-badge">WCAG 2.1</span>
-                <span class="sg-badge">DSFR</span>
-              </div>
-            </div>
-            <div class="skills-group">
-              <div class="sg-label">Développement</div>
-              <div class="sg-badges">
-                <span class="sg-badge">HTML / CSS</span>
-                <span class="sg-badge">JavaScript</span>
-                <span class="sg-badge">Tailwind CSS</span>
-                <span class="sg-badge featured">React Native / Expo</span>
-                <span class="sg-badge">Firebase</span>
-                <span class="sg-badge">Airtable</span>
-                <span class="sg-badge">GitHub</span>
-              </div>
-            </div>
-            <div class="skills-group">
-              <div class="sg-label">Formation</div>
-              <div class="sg-badges">
-                <span class="sg-badge">Pédagogie</span>
-                <span class="sg-badge">Ateliers pratiques</span>
-                <span class="sg-badge">Organisme déclaré</span>
-              </div>
-            </div>
-            <div class="skills-group">
-              <div class="sg-label">Langues</div>
-              <div class="sg-badges">
-                <span class="sg-badge">Français (natif)</span>
-                <span class="sg-badge">Anglais (courant)</span>
-                <span class="sg-badge">Arabe (courant)</span>
-              </div>
-            </div>
-          </div>
-
+    <article class="page pz" id="p-design" style="--f: #f6a3c5" aria-label="Design" inert>
+      <header class="tt">
+        <div class="l">
+          <h1 tabindex="-1">Design</h1>
+          <p>
+            J’ai étudié la sociologie avant le design. Alors j’écoute et j’observe d’abord, et je dessine
+            ensuite.
+          </p>
         </div>
-      </div>
-    </section>
-
-    <!-- ══ CONTACT ════════════════════════════════════════════════════════ -->
-    <section id="contact">
-      <div class="container">
-
-        <div class="s-label">Contact</div>
-
-        <div class="contact-wrap">
-
-          <div class="contact-left reveal">
-            <h2>
-              Parlons d'un<br>
-              projet <em>qui compte.</em>
-            </h2>
-            <p class="contact-sub">
-              Poste ou mission UX/UI, formation, conseil : je travaille avec des personnes qui ont de vrais
-              problèmes à résoudre. Je réponds rapidement.
+      </header>
+      <section class="l">
+        <h2>Ma façon de travailler</h2>
+        <ol class="et4 cinq">
+          <li>
+            <h3>Comprendre</h3>
+            <p>Entretiens utilisateurs, ateliers de cadrage et tri des besoins avec le modèle de Kano.</p>
+          </li>
+          <li>
+            <h3>Cartographier</h3>
+            <p>Parcours, architecture de l’information et fonctions prioritaires.</p>
+          </li>
+          <li>
+            <h3>Concevoir</h3>
+            <p>Wireframes et prototypes Figma, revus avec le client et les développeurs.</p>
+          </li>
+          <li>
+            <h3>Systématiser</h3>
+            <p>Composants, variables, modes et tokens, documentés pour le Dev Mode.</p>
+          </li>
+          <li>
+            <h3>Livrer</h3>
+            <p>Accessibilité RGAA AA, suivi du développement et ajustements du terrain.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="fond">
+        <div class="l deuxc">
+          <div>
+            <h2>Changez une variable, tout suit</h2>
+            <p>C’est l’intérêt d’un design system : une décision prise une fois s’applique partout.</p>
+            <fieldset>
+              <legend>Couleur principale</legend>
+              <div class="pst" id="ds-c"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Style</legend>
+              <div class="chx" id="ds-r"></div>
+            </fieldset>
+          </div>
+          <div class="ui" id="ds-u">
+            <div class="ui-h"><b>Mes cours</b><span class="ui-p">2 nouveaux</span></div>
+            <div class="ui-c">
+              <i></i>
+              <div><b>Figma pour débuter</b><span>Lundi, 9 h</span></div>
+            </div>
+            <div class="ui-c">
+              <i></i>
+              <div><b>Couleurs et contrastes</b><span>Jeudi, 14 h</span></div>
+            </div>
+            <div class="ui-l">Votre e-mail</div>
+            <div class="ui-f">prenom@exemple.fr</div>
+            <div class="ui-b"><span>S’inscrire</span><span>Plus tard</span></div>
+          </div>
+        </div>
+      </section>
+      <section class="l">
+        <h2>D’autres projets</h2>
+        <div class="pj2">
+          <article>
+            <img src="img/gigirh.webp" width="1000" height="563" alt="Couverture du projet GigiRH" />
+            <h3>GigiRH</h3>
+            <p>
+              Site d’une activité RH : design system Figma, audit d’accessibilité WCAG complet et mise en
+              ligne sur Wix.
             </p>
+            <a
+              href="https://www.figma.com/design/cIOMEtv4sQZdzsE5dJZWNA/Design-system-Gigi-rh?node-id=7-11"
+              target="_blank"
+              rel="noopener"
+              >Ouvrir le design system</a
+            >
+          </article>
+          <article>
+            <div class="cv" aria-hidden="true">Site d’un<br />boxeur</div>
+            <h3>Site d’un boxeur</h3>
+            <p>
+              Site vitrine d’un boxeur : direction artistique et maquette complète, autour de son parcours
+              sportif.
+            </p>
+          </article>
+        </div>
+      </section>
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="code">Île suivante : Web</button>
+      </div>
+    </article>
 
-            <div class="contact-links">
-              <a href="mailto:wassilaamoura8@gmail.com" class="cl-item">
-                <div class="cl-icon" aria-hidden="true">📧</div>
-                <div>
-                  <div class="cl-lbl">Email</div>
-                  <div class="cl-val">wassilaamoura8@gmail.com</div>
-                </div>
-              </a>
-              <a href="https://www.linkedin.com/in/wassila-amoura" target="_blank" rel="noopener" class="cl-item">
-                <div class="cl-icon" aria-hidden="true">💼</div>
-                <div>
-                  <div class="cl-lbl">LinkedIn</div>
-                  <div class="cl-val">Wassila Amoura</div>
-                </div>
-              </a>
-              <div class="cl-item" style="cursor:default; border-color:#d4f5e2;">
-                <div class="cl-icon" style="background:#e8fdf1;" aria-hidden="true">✅</div>
-                <div>
-                  <div class="cl-lbl">Disponibilité</div>
-                  <div class="cl-val" style="color:#1a7a45;">Ouverte à un poste ou une mission UX/UI</div>
+    <article class="page pz" id="p-web" style="--f: #a9c25a" aria-label="Développement web" inert>
+      <header class="tt">
+        <div class="l">
+          <h1 tabindex="-1">Web</h1>
+          <p>Je sais ce qu’une maquette coûte à construire, et je parle la langue des développeurs.</p>
+        </div>
+      </header>
+      <section class="fond tq">
+        <div class="l">
+          <h2>Un même bouton, trois métiers</h2>
+          <p>Changez ses réglages : la maquette, le code et la leçon suivent.</p>
+          <div class="rg">
+            <fieldset>
+              <legend>Fond</legend>
+              <div class="pst" id="bt-f"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Texte</legend>
+              <div class="pst" id="bt-t"></div>
+            </fieldset>
+            <div><label for="bt-r">Arrondi</label><input type="range" id="bt-r" min="0" max="28" /></div>
+            <div><label for="bt-m">Marge</label><input type="range" id="bt-m" min="12" max="44" /></div>
+          </div>
+          <div class="tri">
+            <article>
+              <h3>Je le dessine</h3>
+              <div class="vu">
+                <div class="sel">
+                  <div id="bt-d">S’inscrire</div>
+                  <i></i><i></i><i></i><i></i><em id="bt-x"></em>
                 </div>
               </div>
-            </div>
+              <p>Dans Figma, avec ses variables, ses états et sa place dans le design system.</p>
+            </article>
+            <article>
+              <h3>Je le code</h3>
+              <div class="vu nuit"><pre id="bt-c" tabindex="0" aria-label="Code CSS du bouton"></pre></div>
+              <p>En web ou en React Native, avec les mêmes valeurs que la maquette.</p>
+            </article>
+            <article>
+              <h3>Je l’enseigne</h3>
+              <div class="vu">
+                <div class="lc" aria-live="polite">
+                  <strong id="bt-n"></strong>
+                  <div class="jg" aria-hidden="true"><b id="bt-j"></b></div>
+                  <p id="bt-l"></p>
+                </div>
+              </div>
+              <p>En partant d’un cas concret que chacun manipule avant d’apprendre la règle.</p>
+            </article>
           </div>
-
         </div>
+      </section>
+      <section class="l">
+        <h2>Ce que je code</h2>
+        <ol class="et4">
+          <li>
+            <h3>Des sites</h3>
+            <p>
+              HTML, CSS, JavaScript et Tailwind. WordPress, Wix ou Framer quand le client veut modifier son
+              site seul.
+            </p>
+          </li>
+          <li>
+            <h3>Des applications</h3>
+            <p>React Native et Expo pour iOS et Android, jusqu’à la publication sur les stores.</p>
+          </li>
+          <li>
+            <h3>Des données</h3>
+            <p>
+              Firebase pour les comptes et les fonctions serveur, Airtable pour que le client pilote ses
+              données lui-même.
+            </p>
+          </li>
+          <li>
+            <h3>Du design au code</h3>
+            <p>Variables Figma et Tokens Studio, Dev Mode, versions suivies sur GitHub.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="l deuxc">
+        <h2>À voir en vrai</h2>
+        <div>
+          <p>
+            Hitting est sur l’App Store et Google Play. Et cet archipel est aussi du code : de la 3D dans le
+            navigateur, avec Three.js, du HTML et du CSS.
+          </p>
+          <p class="lk2">
+            <button class="btn" type="button" data-page="etude-hitting">Lire l’étude de cas Hitting</button
+            ><a href="https://github.com/LaWass1864" target="_blank" rel="noopener">Voir mon GitHub</a>
+          </p>
+        </div>
+      </section>
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="etude-hitting">Île suivante : Hitting</button>
       </div>
-    </section>
+    </article>
 
-  </main>
+    <article class="page pz" id="p-qui" style="--f: #7fc4bd" aria-label="Qui suis-je&nbsp;?" inert>
+      <header class="tt">
+        <div class="l">
+          <div>
+            <h1 tabindex="-1">Qui suis-je&nbsp;?</h1>
+            <p>Je suis Wassila Amoura. Je conçois, je développe et je forme.</p>
+            <p class="s">
+              J’aime comprendre les besoins des utilisateurs et y répondre avec des outils numériques qui
+              simplifient leur travail.
+            </p>
+          </div>
+          <img src="img/portrait.webp" width="720" height="754" alt="Portrait illustré de Wassila Amoura" />
+        </div>
+      </header>
+      <section class="l">
+        <h2>Mon parcours</h2>
+        <ol class="vol">
+          <li>
+            <b>2013</b>
+            <p>Master 2 de sociologie</p>
+          </li>
+          <li>
+            <b>2020</b>
+            <p>Reconversion, je deviens développeuse web</p>
+          </li>
+          <li>
+            <b>2022</b>
+            <p>Je me spécialise en UX/UI design</p>
+          </li>
+          <li>
+            <b>2025</b>
+            <p>Je me lance à mon compte, comme formatrice et designer. Je commence Hitting.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="fond">
+        <div class="l loisirs">
+          <div>
+            <h2>Quand je ne travaille pas</h2>
+            <p class="fort">Les voyages, la musique et les concerts.</p>
+            <a class="btn" href="#contact">Me contacter</a>
+          </div>
+          <div class="objets">
+            <svg class="av" aria-hidden="true" viewBox="0 0 240 144">
+              <path d="M10 47Q8 16 28 14H44Q58 14 58 34L60 66 20 72Z" fill="#f4709f"/>
+              <ellipse cx="136" cy="45" rx="25" ry="14" fill="#2f6f76"/>
+              <path d="M8 69 60 60C88 50 112 43 144 43H200V103H142C108 103 84 92 66 81Z" fill="#f58f35"/>
+              <path d="M66 81C84 92 108 103 142 103H200V88H142C112 88 88 85 66 81Z" fill="#d9731f"/>
+              <path d="M26 62Q30 50 44 50H60L54 66 48 80Q44 88 32 86L18 84Z" fill="#d9517f"/>
+              <path d="M194 43 214 47Q222 72 214 99L194 103Q202 72 194 43Z" fill="#fffaf4"/>
+              <path d="M160 100 154 122M176 100 182 122" stroke="#fffaf4" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="154" cy="126" r="11" fill="#16292e"/><circle cx="182" cy="126" r="11" fill="#16292e"/>
+              <path d="M130 66 153 20Q160 6 178 6H190Q208 6 201 22L178 66Q176 70 170 70H134Q128 70 130 66Z" fill="#f4709f"/>
+              <path d="M146 34H195L188 47H139.5Z" fill="#fffaf4"/>
+              <circle cx="223" cy="73" r="8" fill="#f4709f"/>
+              <ellipse cx="219" cy="73" rx="11" ry="56" fill="#fff" opacity=".35"/>
+              <rect x="216" y="15" width="6" height="116" rx="3" fill="#16292e"/>
+            </svg>
+            <svg class="cq" aria-hidden="true" viewBox="0 0 180 180">
+              <path d="M32 112V88a58 58 0 0 1 116 0v24" fill="none" stroke="#f4709f" stroke-width="18" stroke-linecap="round" />
+              <path d="M44 72a48 48 0 0 1 60-32" fill="none" stroke="#ffc4da" stroke-width="5" stroke-linecap="round" />
+              <rect x="14" y="94" width="34" height="66" rx="16" fill="#f4709f" />
+              <rect x="132" y="94" width="34" height="66" rx="16" fill="#f4709f" />
+              <rect x="40" y="98" width="20" height="58" rx="10" fill="#2f6f76" />
+              <rect x="120" y="98" width="20" height="58" rx="10" fill="#2f6f76" />
+            </svg>
+          </div>
+        </div>
+      </section>
+      <div class="suite">
+        <a href="mailto:wassilaamoura8@gmail.com">wassilaamoura8@gmail.com</a
+        ><button type="button" data-page="etude-hitting">Île suivante : Hitting</button>
+      </div>
+    </article>
 
-  <!-- ══ FOOTER ════════════════════════════════════════════════════════ -->
-  <footer>
-    <div class="footer-inner">
-      <a class="foot-logo" href="#hero">Wassila<span>.</span></a>
-      <span class="foot-copy">
-        Product Designer UX/UI · Développeuse front-end · Formatrice · 2026
-      </span>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-
+    <script src="js/image-telephone.js"></script>
+    <script src="js/three.min.js"></script>
+    <script src="js/archipel.js"></script>
+    <script src="js/etude-hitting.js"></script>
+    <script src="js/formations.js"></script>
+    <script src="js/amoki-design-web.js"></script>
+  </body>
 </html>
