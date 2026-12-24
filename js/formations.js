@@ -95,7 +95,7 @@
   };
   $("copie").onclick = async (e) => {
     try {
-      await navigator.clipboard.writeText("wassilaamoura8@gmail.com");
+      await navigator.clipboard.writeText("contact@wassila-amoura.fr");
       e.target.textContent = "Adresse copiée";
     } catch {
       e.target.textContent = "Sélectionnez l’adresse";
