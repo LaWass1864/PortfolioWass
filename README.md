@@ -14,6 +14,7 @@ Double-cliquez sur `index.html`, ou ouvrez le dossier dans VS Code et lancez Liv
 | Les couleurs, les tailles et la mise en page | `css/style.css` |
 | Les îles, l’avion, la mer et la caméra | `js/archipel.js` |
 | L’intro animée (avion et « Wassila ») | `js/intro.js` et `css/intro.css` |
+| L’ambiance sonore et son volume (coupée par défaut, bouton en haut à droite) | `js/son.js` |
 | La démo de matching de la page Hitting | `js/etude-hitting.js` |
 | Les contenus et l’exercice de la page Formations | `js/formations.js` |
 | Les parties interactives des pages Amoki, Design et Web | `js/amoki-design-web.js` |

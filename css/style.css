@@ -90,6 +90,43 @@ a {
   background: var(--ink);
   color: #fff;
 }
+/* Bouton du son, en haut à droite. Le menu s'arrête avant lui */
+.son {
+  position: fixed;
+  z-index: 6;
+  top: 14px;
+  right: clamp(14px, 3vw, 40px);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fffaf4;
+  color: #16292e;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0002;
+}
+.son:not([hidden]) {
+  display: grid;
+  place-items: center;
+}
+.son[aria-pressed="true"] {
+  background: #16292e;
+  color: #fff;
+}
+.son[aria-pressed="false"] .ondes,
+.son[aria-pressed="true"] .coupe {
+  display: none;
+}
+.son:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 8px #16292e;
+}
+body:has(.son:not([hidden])) .menu {
+  right: calc(clamp(14px, 3vw, 40px) + 50px);
+  padding-right: 14px;
+  mask-image: linear-gradient(to left, #0000, #000 14px);
+}
 main {
   position: relative;
   z-index: 2;

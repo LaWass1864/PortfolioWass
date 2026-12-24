@@ -1226,6 +1226,9 @@
       O.forEach((o, i) => {
         const u = o.userData,
           ci = Math.abs(ou - i) < 0.62 ? 1 : 0;
+        /* Une île surgit : son.js joue un « pop » */
+        if (ci && !u.la) dispatchEvent(new Event("ile"));
+        u.la = ci;
         if (calme) u.k = 1;
         else {
           for (let s = 0; s < 2; s++) {
